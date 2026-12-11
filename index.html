@@ -3986,7 +3986,7 @@ const AI = {
       const s = localStorage.getItem('chemDay_api'); if (s) return s.replace(/\/$/, '');
     } catch (e) { }
     if (location.protocol === 'file:' || /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return 'http://127.0.0.1:5000';
-    return 'https://chem-day-safety.onrender.com';
+    return 'https://chem-day-ai.onrender.com';
   },
   wake() {
     const ctl = new AbortController(); setTimeout(() => ctl.abort(), 70000);
