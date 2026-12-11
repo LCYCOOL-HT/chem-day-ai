@@ -1,0 +1,104 @@
+[
+ {
+  "no": 1,
+  "q": "為什麼不能穿自己的運動鞋進廠？",
+  "ctx": null,
+  "answer": "不能穿自己的運動鞋進廠，因為廠區有重物掉落、化學品噴濺的危險，必須穿安全鞋才能保護腳趾。（職業安全衛生設施規則 §278）",
+  "found": true,
+  "sources": [
+   {
+    "title": "換裝與進廠檢查",
+    "path": "遊戲/換裝與進廠檢查.md",
+    "cite": "§278"
+   }
+  ],
+  "pages_read": [
+   "遊戲/換裝與進廠檢查.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 425,
+    "completion": 20,
+    "total": 445,
+    "sec": 1.2
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 1043,
+    "completion": 91,
+    "total": 1134,
+    "sec": 0.8,
+    "ref_chars": 463
+   }
+  ]
+ },
+ {
+  "no": 2,
+  "q": "可燃氣體外洩的時候要往哪裡跑？",
+  "ctx": null,
+  "answer": "往上風或側風方向撤離，別往下風走，因為氣體會跟著飄過來。（核心觀念：往上風處走，不穿越氣體）",
+  "found": true,
+  "sources": [
+   {
+    "title": "可燃氣體濃度上升",
+    "path": "事件/可燃氣體濃度上升.md",
+    "cite": "核心觀念"
+   }
+  ],
+  "pages_read": [
+   "事件/可燃氣體濃度上升.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 473,
+    "completion": 23,
+    "total": 496,
+    "sec": 0.5
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 1894,
+    "completion": 86,
+    "total": 1980,
+    "sec": 0.8,
+    "ref_chars": 1416
+   }
+  ]
+ },
+ {
+  "no": 3,
+  "q": "化學品漏出來，為什麼不能用水沖掉？",
+  "ctx": null,
+  "answer": "不能用水沖掉，會讓化學品擴散更快，甚至流入雨水溝造成環境污染。先蓋住雨水溝，再用吸液棉由外往內圍住，避免液體被水流帶走。這是一般做法，實際以你們廠的規定為準。",
+  "found": true,
+  "sources": [
+   {
+    "title": "化學品洩漏",
+    "path": "事件/化學品洩漏.md",
+    "cite": "公司常見做法"
+   }
+  ],
+  "pages_read": [
+   "事件/化學品洩漏.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 523,
+    "completion": 87,
+    "total": 610,
+    "sec": 0.7
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2495,
+    "completion": 144,
+    "total": 2639,
+    "sec": 1.1,
+    "ref_chars": 2000
+   }
+  ]
+ }
+]

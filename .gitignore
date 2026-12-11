@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+server/cache/
+# 第 5 堂作業報告用的截圖，README 沒用到
+畫面截圖/作業_*
+畫面截圖/m2.png
+畫面截圖/m4.png

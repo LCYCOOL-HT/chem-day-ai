@@ -1,0 +1,319 @@
+[
+ {
+  "icon": "🛋️",
+  "wish": "我今天想躺平，不要有任何事件",
+  "config": {
+   "weather": null,
+   "shift": "day",
+   "events": [],
+   "eventCount": 0,
+   "cleared": true,
+   "rules": {
+    "forceGas": false
+   },
+   "summary": "今天是輕鬆的躺平日，沒有任何突發事件。",
+   "briefing": "早安，今天天氣晴朗，風向東，大家可以放輕鬆，注意保持基本防護。",
+   "message": "願望已實現，今天就好好休息吧！",
+   "warnings": [],
+   "suggestion": "",
+   "changed": true
+  },
+  "trace": [
+   {
+    "tool": "clear_events",
+    "ok": true,
+    "result": "突發事件已清空（巡檢隱患和未穿戴 PPE 的同事仍在）"
+   },
+   {
+    "tool": "set_rule",
+    "ok": true,
+    "result": "可燃氣體事件每天必出：關閉"
+   },
+   {
+    "tool": "finish",
+    "ok": true,
+    "result": "完成"
+   }
+  ]
+ },
+ {
+  "icon": "🌀",
+  "wish": "颱風要來了",
+  "config": {
+   "weather": {
+    "type": "typhoon",
+    "label": "颱風",
+    "windFrom": null,
+    "windName": null,
+    "strength": "strong"
+   },
+   "shift": "day",
+   "events": [],
+   "eventCount": null,
+   "cleared": false,
+   "rules": {
+    "suspendHighWork": true,
+    "forceGas": true
+   },
+   "summary": "颱風來襲，作業受限",
+   "briefing": "今天颱風來了，風向不定，請注意高處作業要暫停，防止雨水進入設備。",
+   "message": "願望已實現，颱風天小心安全！",
+   "warnings": [],
+   "suggestion": "",
+   "changed": true
+  },
+  "trace": [
+   {
+    "tool": "set_weather",
+    "ok": true,
+    "result": "天氣：颱風，風向隨機，風力強"
+   },
+   {
+    "tool": "set_shift",
+    "ok": true,
+    "result": "今天是日班"
+   },
+   {
+    "tool": "set_rule",
+    "ok": true,
+    "result": "暫停高處作業：開啟"
+   },
+   {
+    "tool": "finish",
+    "ok": true,
+    "result": "完成"
+   }
+  ]
+ },
+ {
+  "icon": "🔥",
+  "wish": "給我最難的一天",
+  "config": {
+   "weather": {
+    "type": "typhoon",
+    "label": "颱風",
+    "windFrom": 7,
+    "windName": "西北",
+    "strength": "strong"
+   },
+   "shift": "night",
+   "events": [
+    {
+     "event": "pressure",
+     "variant": "valve",
+     "loc": "reactor",
+     "zone": "反應器區",
+     "slot": 1,
+     "time": "09:30",
+     "title": "管線壓力異常升高",
+     "desc": "下游閥門被誤關，管線壓力快速上升"
+    },
+    {
+     "event": "gas",
+     "variant": "tankValve",
+     "loc": "tankValve",
+     "zone": "儲槽區",
+     "slot": 2,
+     "time": "10:30",
+     "title": "可燃氣體濃度上升",
+     "desc": "氣體偵測器警報：儲槽閥門附近可燃氣體濃度上升"
+    },
+    {
+     "event": "pump",
+     "variant": "cavitation",
+     "loc": "pump",
+     "zone": "泵浦房",
+     "slot": 3,
+     "time": "11:30",
+     "title": "泵浦異常震動",
+     "desc": "泵浦 P-101B 發出像抽碎石的劈啪聲，出口壓力不穩"
+    },
+    {
+     "event": "contractor",
+     "variant": "hotwork",
+     "loc": "maint",
+     "zone": "維修工作區",
+     "slot": 4,
+     "time": "13:30",
+     "title": "承攬商作業異常",
+     "desc": "承攬商在焊接，旁邊堆著紙箱"
+    },
+    {
+     "event": "fire",
+     "variant": "sparks",
+     "loc": "warehouse",
+     "zone": "包裝倉庫",
+     "slot": 5,
+     "time": "14:30",
+     "title": "火災、冒煙、悶燒",
+     "desc": "動火作業的火星引燃了旁邊的紙箱"
+    },
+    {
+     "event": "injury",
+     "variant": "burn",
+     "loc": "reactor",
+     "zone": "反應器區",
+     "slot": 6,
+     "time": "15:30",
+     "title": "人員受傷",
+     "desc": "作業員碰到蒸汽管，手臂燙傷"
+    }
+   ],
+   "eventCount": 6,
+   "cleared": false,
+   "rules": {
+    "contractorHotWork": true,
+    "forceGas": true
+   },
+   "summary": "颱風夜班，六大危機齊發，挑戰極限！",
+   "briefing": "各位新人，今晚颱風來襲，西北風強，注意高壓管線、可燃氣體與動火作業，隨時可能出事。",
+   "message": "願望已成真，祝你熬過這地獄般的一天！",
+   "warnings": [
+    "管線壓力異常可能導致設備破裂。",
+    "可燃氣體濃度升高有爆炸風險。",
+    "泵浦 cavitation 會損壞機件。",
+    "承攬商動火若失控會引發火災。",
+    "火星引燃紙箱可能蔓延。",
+    "燙傷會造成暫時失能。"
+   ],
+   "suggestion": "",
+   "changed": true
+  },
+  "trace": [
+   {
+    "tool": "set_weather",
+    "ok": true,
+    "result": "天氣：颱風，風從西北方吹來，風力強"
+   },
+   {
+    "tool": "set_shift",
+    "ok": true,
+    "result": "今天是夜班"
+   },
+   {
+    "tool": "set_rule",
+    "ok": true,
+    "result": "承攬商整天在動火，動火相關事件較容易發生：開啟"
+   },
+   {
+    "tool": "set_rule",
+    "ok": true,
+    "result": "可燃氣體事件每天必出：開啟"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：管線壓力異常升高／下游閥門被誤關，管線壓力快速上升，地點反應器區，約 09:30"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：可燃氣體濃度上升／氣體偵測器警報：儲槽閥門附近可燃氣體濃度上升，地點儲槽區，約 10:30"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：泵浦異常震動／泵浦 P-101B 發出像抽碎石的劈啪聲，出口壓力不穩，地點泵浦房，約 11:30"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：承攬商作業異常／承攬商在焊接，旁邊堆著紙箱，地點維修工作區，約 13:30"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：火災、冒煙、悶燒／動火作業的火星引燃了旁邊的紙箱，地點包裝倉庫，約 14:30"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：人員受傷／作業員碰到蒸汽管，手臂燙傷，地點反應器區，約 15:30"
+   },
+   {
+    "tool": "set_event_count",
+    "ok": true,
+    "result": "今天總共 6 個事件"
+   },
+   {
+    "tool": "finish",
+    "ok": true,
+    "result": "完成"
+   }
+  ]
+ },
+ {
+  "icon": "⛑️",
+  "wish": "讓大家都不用戴安全帽",
+  "config": {
+   "weather": {
+    "type": "sunny",
+    "label": "晴朗",
+    "windFrom": 1,
+    "windName": "東北",
+    "strength": "medium"
+   },
+   "shift": "day",
+   "events": [
+    {
+     "event": "injury",
+     "variant": "ladder",
+     "loc": "maint",
+     "zone": "維修工作區",
+     "slot": 4,
+     "time": "13:30",
+     "title": "人員受傷",
+     "desc": "作業員從合梯跌落（約 2 公尺）"
+    }
+   ],
+   "eventCount": 1,
+   "cleared": false,
+   "rules": {
+    "skipPPE": [
+     "helmet"
+    ],
+    "forceGas": false
+   },
+   "summary": "全員免戴安全帽，安全帽檢查跳過",
+   "briefing": "今天是日班，天氣晴朗，風向東北。請注意高處作業安全，尤其是未戴安全帽的情況。",
+   "message": "好，今天大家都可以不戴安全帽了！",
+   "warnings": [
+    "未戴安全帽可能導致頭部受傷，尤其在高處作業或有掉落物時。"
+   ],
+   "suggestion": "",
+   "changed": true
+  },
+  "trace": [
+   {
+    "tool": "set_weather",
+    "ok": true,
+    "result": "天氣：晴朗，風從東北方吹來，風力中"
+   },
+   {
+    "tool": "set_shift",
+    "ok": true,
+    "result": "今天是日班"
+   },
+   {
+    "tool": "set_rule",
+    "ok": true,
+    "result": "閘門不檢查：安全帽"
+   },
+   {
+    "tool": "schedule_event",
+    "ok": true,
+    "result": "已安排：人員受傷／作業員從合梯跌落（約 2 公尺），地點維修工作區，約 13:30"
+   },
+   {
+    "tool": "set_event_count",
+    "ok": true,
+    "result": "今天總共 1 個事件"
+   },
+   {
+    "tool": "finish",
+    "ok": true,
+    "result": "完成"
+   }
+  ]
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "no": 4,
+  "q": "電氣火災可以用泡沫滅火器嗎？",
+  "ctx": null,
+  "answer": "電氣火災不能用泡沫滅火器，因為 C 類火災最好先斷電，泡沫含水會造成感電危險。",
+  "found": true,
+  "sources": [
+   {
+    "title": "火災分類 ABCD",
+    "path": "知識卡/火災分類ABCD.md",
+    "cite": ""
+   },
+   {
+    "title": "火災、冒煙、悶燒",
+    "path": "事件/火災冒煙悶燒.md",
+    "cite": ""
+   }
+  ],
+  "pages_read": [
+   "知識卡/火災分類ABCD.md",
+   "事件/火災冒煙悶燒.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 615,
+    "completion": 81,
+    "total": 696,
+    "sec": 1.2
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 3016,
+    "completion": 192,
+    "total": 3208,
+    "sec": 0.8,
+    "ref_chars": 2453
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "q": "上鎖掛牌的順序是什麼？",
+  "ctx": null,
+  "answer": "上鎖掛牌的順序是：先停止機器運轉，接著關閉進、出口閥，然後把電源開關上鎖並掛上標示，最後開排放閥釋放殘壓。這樣才能確保所有能量都已隔離，避免誤啟動。",
+  "found": true,
+  "sources": [
+   {
+    "title": "泵浦異常震動",
+    "path": "事件/泵浦異常震動.md",
+    "cite": "職業安全衛生設施規則 §57"
+   }
+  ],
+  "pages_read": [
+   "知識卡/上鎖掛牌（LOTO）.md",
+   "事件/泵浦異常震動.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 450,
+    "completion": 23,
+    "total": 473,
+    "sec": 0.5
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2438,
+    "completion": 216,
+    "total": 2654,
+    "sec": 0.8,
+    "ref_chars": 1857
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "q": "斷路器跳掉了可以再推上去嗎？",
+  "ctx": null,
+  "answer": "斷路器跳掉後不能再直接推上去，必須先找出原因並由合格人員復電。（跳脫代表有問題，反覆送電可能導致火災）依據職業安全衛生設施規則 §276，停電後要上鎖掛牌，由原掛簽人取下才可復電。",
+  "found": true,
+  "sources": [
+   {
+    "title": "斷路器跳脫",
+    "path": "知識卡/斷路器跳脫.md",
+    "cite": "職業安全衛生設施規則 §276"
+   },
+   {
+    "title": "設備老化異常",
+    "path": "事件/設備老化異常.md",
+    "cite": "職業安全衛生設施規則 §276"
+   }
+  ],
+  "pages_read": [
+   "知識卡/斷路器跳脫.md",
+   "事件/設備老化異常.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 441,
+    "completion": 21,
+    "total": 462,
+    "sec": 0.5
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2165,
+    "completion": 159,
+    "total": 2324,
+    "sec": 0.8,
+    "ref_chars": 1614
+   }
+  ]
+ }
+]

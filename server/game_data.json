@@ -1,0 +1,3617 @@
+{
+  "DIRS": [
+    {
+      "n": "北",
+      "v": [
+        0,
+        -1
+      ]
+    },
+    {
+      "n": "東北",
+      "v": [
+        0.7071,
+        -0.7071
+      ]
+    },
+    {
+      "n": "東",
+      "v": [
+        1,
+        0
+      ]
+    },
+    {
+      "n": "東南",
+      "v": [
+        0.7071,
+        0.7071
+      ]
+    },
+    {
+      "n": "南",
+      "v": [
+        0,
+        1
+      ]
+    },
+    {
+      "n": "西南",
+      "v": [
+        -0.7071,
+        0.7071
+      ]
+    },
+    {
+      "n": "西",
+      "v": [
+        -1,
+        0
+      ]
+    },
+    {
+      "n": "西北",
+      "v": [
+        -0.7071,
+        -0.7071
+      ]
+    }
+  ],
+  "CARD_CATS": [
+    [
+      "equip",
+      "設備"
+    ],
+    [
+      "chem",
+      "化學品"
+    ],
+    [
+      "prot",
+      "防護"
+    ],
+    [
+      "resp",
+      "應變"
+    ],
+    [
+      "aid",
+      "急救"
+    ],
+    [
+      "cont",
+      "承攬管理"
+    ]
+  ],
+  "CARDS": [
+    {
+      "id": "psv",
+      "cat": "equip",
+      "title": "安全閥（PSV）",
+      "plain": "壓力過高時自動打開洩壓的最後一道防線；安全閥前後的停止閥平時必須全開，只有維修時才可關閉（高壓氣體勞工安全規則第70條）。",
+      "fact": "安全閥出口可能突然噴出高壓流體，不要站在出口旁邊。",
+      "icon": "valve"
+    },
+    {
+      "id": "cavitation",
+      "cat": "equip",
+      "title": "氣蝕",
+      "plain": "泵浦入口壓力不夠，液體裡產生氣泡又破掉，聲音像在抽碎石，會把葉輪打出坑洞。",
+      "fact": "入口閥沒全開是氣蝕的常見原因之一。",
+      "icon": "pump"
+    },
+    {
+      "id": "standby",
+      "cat": "equip",
+      "title": "備用泵",
+      "plain": "平常待命的第二台泵浦，主泵出問題時先切換到備用泵，生產不中斷，再安全地檢修主泵。",
+      "fact": "備用泵也要定期試轉，才能確保需要時真的能用。",
+      "icon": "pump"
+    },
+    {
+      "id": "dike",
+      "cat": "equip",
+      "title": "防液堤與二次圍堵",
+      "plain": "儲槽四周的矮牆，第一層容器漏了，還有第二層把液體擋住，不讓它流到廠外。",
+      "fact": "防液堤的排水閥平時要關閉，否則形同虛設。",
+      "icon": "tank"
+    },
+    {
+      "id": "arc",
+      "cat": "equip",
+      "title": "電弧",
+      "plain": "電流穿過空氣形成的強烈閃光與高溫，可能造成嚴重灼傷；冒煙的電盤不要開門。",
+      "fact": "電弧的溫度比太陽表面還高。",
+      "icon": "arc"
+    },
+    {
+      "id": "breaker",
+      "cat": "equip",
+      "title": "斷路器跳脫",
+      "plain": "電流異常時斷路器會自動切斷電源，俗稱「跳電」。跳脫代表有問題，不可反覆重新送電。",
+      "fact": "反覆強制送電，可能讓小故障變成火災。",
+      "icon": "bolt"
+    },
+    {
+      "id": "pm",
+      "cat": "equip",
+      "title": "預防保養",
+      "plain": "設備還沒壞之前就定期檢查、更換零件，把小問題擋在發生事故之前。",
+      "fact": "找出根本原因，才不會一再發生同樣的問題。",
+      "icon": "gear"
+    },
+    {
+      "id": "thermal",
+      "cat": "equip",
+      "title": "熱像儀",
+      "plain": "能把溫度變成彩色畫面的相機，不用碰觸就能找出過熱的端子、馬達或電纜。",
+      "fact": "本來就熱的蒸汽管不是異常，要和平常比較。",
+      "icon": "thermo"
+    },
+    {
+      "id": "vfd",
+      "cat": "equip",
+      "title": "變頻器",
+      "plain": "控制馬達轉速的電氣設備，過熱時會自動跳脫停機保護自己。",
+      "fact": "變頻器散熱風扇堵塞是過熱的常見原因。",
+      "icon": "bolt"
+    },
+    {
+      "id": "sds",
+      "cat": "chem",
+      "title": "SDS 安全資料表",
+      "plain": "每種化學品的說明書，寫著危害、防護與急救方式；依法要放在工作場所容易取得的地方。",
+      "fact": "不知道是什麼化學品，就不要碰。",
+      "icon": "doc"
+    },
+    {
+      "id": "ghs",
+      "cat": "chem",
+      "title": "GHS 危害圖示",
+      "plain": "紅框菱形的危害標誌，例如火焰代表易燃、腐蝕圖代表會灼傷皮膚與金屬。",
+      "fact": "GHS 是全球調和制度，各國看到同樣的圖就懂。",
+      "icon": "chem"
+    },
+    {
+      "id": "lel",
+      "cat": "chem",
+      "title": "LEL 爆炸下限",
+      "plain": "可燃氣體濃到能被點燃的最低濃度。濃度達爆炸下限 30% 以上時，應立即讓人員退避、停止使用火源並加強通風（職業安全衛生設施規則第177條）。",
+      "fact": "偵測器用 %LEL 顯示，數字越高越危險。",
+      "icon": "gauge"
+    },
+    {
+      "id": "exproof",
+      "cat": "chem",
+      "title": "防爆電器",
+      "plain": "特別設計、不會產生火花點燃氣體的電器；可燃氣體區要用防爆無線電，不可用一般手機。",
+      "fact": "連開關電燈都可能產生小火花。",
+      "icon": "bolt"
+    },
+    {
+      "id": "static",
+      "cat": "chem",
+      "title": "靜電接地",
+      "plain": "把設備或容器接地，讓靜電導走，不會產生火花；灌注或卸收可燃液體時要採取接地等去除靜電的措施（設施規則第175條）。",
+      "fact": "倒溶劑時液體流動本身就會產生靜電。",
+      "icon": "bolt"
+    },
+    {
+      "id": "selfheat",
+      "cat": "chem",
+      "title": "蓄熱自燃",
+      "plain": "物料堆積時熱散不出去，溫度越來越高，最後自己燒起來；殘膠廢料、油布要妥善存放。",
+      "fact": "悶燒可能從內部開始，外表看不出來。",
+      "icon": "flame"
+    },
+    {
+      "id": "spillkit",
+      "cat": "chem",
+      "title": "吸液棉與溢漏處理箱",
+      "plain": "吸收漏出液體的專用棉材；從外往內圍，先護住雨水溝，用過的放入有標示的廢棄物桶。",
+      "fact": "用水沖會讓化學品擴散，有些還會反應放熱。",
+      "icon": "drop"
+    },
+    {
+      "id": "ppe_last",
+      "cat": "prot",
+      "title": "PPE 是最後一道防線",
+      "plain": "安全帽、護目鏡、手套、安全鞋、耳塞等保護身體的裝備；不同區域需要不同防護。",
+      "fact": "消除危害、工程控制、管理控制之後，PPE 是最後一道保護。",
+      "icon": "helmet"
+    },
+    {
+      "id": "loto",
+      "cat": "prot",
+      "title": "上鎖掛牌（LOTO）",
+      "plain": "維修前停止運轉、上鎖並設置標示，並釋放殘壓，確保沒有人能意外啟動機器（設施規則第57條；116 年 1 月 1 日起還須訂定危害防止計畫，包含作業許可程序）。",
+      "fact": "鎖頭的鑰匙由上鎖的人自己保管。",
+      "icon": "lock"
+    },
+    {
+      "id": "harness",
+      "cat": "prot",
+      "title": "安全帶",
+      "plain": "高度 2 公尺以上有墜落之虞的作業必須使用；屋頂、施工架組拆等作業要用全身背負式安全帶。",
+      "fact": "安全帶要掛在比腰高的牢固點。",
+      "icon": "shield"
+    },
+    {
+      "id": "shower",
+      "cat": "prot",
+      "title": "緊急沖淋與洗眼器",
+      "plain": "化學品噴到身上或眼睛時，用大量清水沖洗至少 15 分鐘的設備，綠色標示；要定期試水確認出水正常。",
+      "fact": "沖洗時同時脫除受污染的衣物。",
+      "icon": "shower"
+    },
+    {
+      "id": "refuge",
+      "cat": "prot",
+      "title": "退避權",
+      "plain": "發現有立即發生危險之虞時，勞工可在不危及他人的情況下先停止作業、退避到安全場所並立即向主管報告，雇主不得因此處罰（職業安全衛生法第18條）。",
+      "fact": "保護自己是權利，也是責任。",
+      "icon": "shield"
+    },
+    {
+      "id": "forklift",
+      "cat": "prot",
+      "title": "堆高機作業安全",
+      "plain": "作業時除座位外不得載人、每天作業前要檢點；行人走人行道，遠離堆高機作業範圍。",
+      "fact": "堆高機倒車時駕駛視線不佳，行人更要主動避開。",
+      "icon": "forklift"
+    },
+    {
+      "id": "autocheck",
+      "cat": "prot",
+      "title": "自動檢查",
+      "plain": "依法對機械、設備與作業定期或作業前做的檢查，要實際到現場、實際操作確認，異常要立即處理並記錄。",
+      "fact": "只用眼睛看一眼就打勾，等於沒檢查。",
+      "icon": "doc"
+    },
+    {
+      "id": "report_first",
+      "cat": "resp",
+      "title": "先通報再處理",
+      "plain": "發現異常 → 確保自身安全 → 通報控制室 → 依程序處理 → 不獨自冒險。",
+      "fact": "通報時說清楚：地點、讀數、現象。",
+      "icon": "bell"
+    },
+    {
+      "id": "windsock",
+      "cat": "resp",
+      "title": "風向袋與上風處",
+      "plain": "風向袋飄向的那一邊就是下風處；氣體外洩時往上風或側風方向撤離。",
+      "fact": "工具箱會議會提醒今天的風向。",
+      "icon": "wind"
+    },
+    {
+      "id": "muster",
+      "cat": "resp",
+      "title": "緊急集合點",
+      "plain": "疏散時大家集合、點名的地方，用綠色地面標線標示。",
+      "fact": "清點人數才知道有沒有人還在現場。",
+      "icon": "people"
+    },
+    {
+      "id": "fireclass",
+      "cat": "resp",
+      "title": "火災分類 ABCD",
+      "plain": "A 普通、B 油類、C 電氣、D 金屬火災，不同類別要用不同滅火器；C 類最好先斷電，不可用水或泡沫。",
+      "fact": "二氧化碳滅火器不適合 A 類火災，密閉空間使用有缺氧風險。",
+      "icon": "ext"
+    },
+    {
+      "id": "tetra",
+      "cat": "resp",
+      "title": "燃燒四面體",
+      "plain": "燃燒需要可燃物、助燃物（氧氣）、熱能、連鎖反應；四種滅火法是隔離、窒息、冷卻、抑制。",
+      "fact": "拿掉任一個要素，火就會熄滅。",
+      "icon": "flame"
+    },
+    {
+      "id": "pass",
+      "cat": "resp",
+      "title": "拉瞄壓掃",
+      "plain": "拉開安全插梢、握住皮管瞄準火源底部、把握把壓到底、左右掃射；站在上風處、距火源約 1–2 公尺。",
+      "fact": "瞄火焰上方是沒有用的。",
+      "icon": "ext"
+    },
+    {
+      "id": "hydrant",
+      "cat": "resp",
+      "title": "室內消防栓",
+      "plain": "牆上的消防水帶箱，需 2 人操作，口訣「按、開、拿、拉、轉」；水壓反作用力大，要握緊瞄子。",
+      "fact": "水帶拉出時不可打結。",
+      "icon": "water"
+    },
+    {
+      "id": "selffire",
+      "cat": "resp",
+      "title": "自衛消防編組",
+      "plain": "員工分組負責滅火、通報、避難引導；50 人以上還要加上安全防護班與救護班。",
+      "fact": "平時演練，緊急時才知道自己的任務。",
+      "icon": "people"
+    },
+    {
+      "id": "nearmiss",
+      "cat": "resp",
+      "title": "虛驚事件",
+      "plain": "差一點就出事的狀況，也要回報，因為它是事故的預告。",
+      "fact": "每一次虛驚都是免費的教訓。",
+      "icon": "bell"
+    },
+    {
+      "id": "burn",
+      "cat": "aid",
+      "title": "沖脫泡蓋送",
+      "plain": "燙傷處理口訣：用流動冷水沖約 15–30 分鐘、在水中脫去衣物、泡冷水、蓋上乾淨布、送醫。",
+      "fact": "不要塗牙膏或醬油，也不要弄破水泡。",
+      "icon": "water"
+    },
+    {
+      "id": "estop",
+      "cat": "aid",
+      "title": "急停按鈕",
+      "plain": "機器上紅色的蕈狀大按鈕，一按機器立刻停止；有人被捲夾時先按急停。",
+      "fact": "平常就要知道急停按鈕在哪裡。",
+      "icon": "stop"
+    },
+    {
+      "id": "pressure",
+      "cat": "aid",
+      "title": "直接加壓止血",
+      "plain": "用手或敷料直接用力壓住傷口，持續不放，直到血止住或救護人員接手；四肢大出血、加壓止不住時使用止血帶。",
+      "fact": "中途放開察看傷口，會讓出血再開始。",
+      "icon": "bandage"
+    },
+    {
+      "id": "cpr",
+      "cat": "aid",
+      "title": "叫叫壓電",
+      "plain": "民眾版 CPR 口訣：叫（拍雙肩呼喚確認意識）、叫（大聲呼救、打 119、拿 AED）、壓（每分鐘 100–120 下、深度 5–6 公分）、電（使用 AED）。",
+      "fact": "CPR 需要實際練習，請參加急救訓練。",
+      "icon": "heart"
+    },
+    {
+      "id": "aed",
+      "cat": "aid",
+      "title": "AED",
+      "plain": "自動體外心臟電擊去顫器，會用語音一步步教你操作，口訣「開、貼、插、電」；電擊後立刻繼續壓胸。",
+      "fact": "不會用也沒關係，打開它就會說話教你。",
+      "icon": "aed"
+    },
+    {
+      "id": "nomove",
+      "cat": "aid",
+      "title": "傷者不隨意移動",
+      "plain": "墜落或撞擊可能有頸、背傷害，除非現場不安全，讓傷者維持發現時的姿勢，等待專業人員。",
+      "fact": "扶起來走走看，可能讓傷勢更嚴重。",
+      "icon": "cross"
+    },
+    {
+      "id": "afteracc",
+      "cat": "aid",
+      "title": "職災發生後",
+      "plain": "雇主應立即急救、搶救，並會同勞工代表調查、分析、記錄；死亡、罹災 3 人以上，或罹災 1 人以上且需住院時，應在 8 小時內通報勞動檢查機構；未經許可不得移動或破壞現場（職業安全衛生法第37條）。",
+      "fact": "保留現場是為了找出真正原因，避免再發生。",
+      "icon": "doc"
+    },
+    {
+      "id": "contractor",
+      "cat": "cont",
+      "title": "承攬管理",
+      "plain": "交付承攬前要做風險評估並告知危害；共同作業時設置協議組織、連繫調整、巡視、指導教育訓練，並管制機械與人員進場（職業安全衛生法第26、27條，新版自 115 年 7 月 1 日施行）。",
+      "fact": "承攬商的安全，也是我們的責任。",
+      "icon": "people"
+    },
+    {
+      "id": "lifting",
+      "cat": "cont",
+      "title": "吊掛作業",
+      "plain": "吊車吊東西時，要防止人員進入吊舉物下方；吊具要檢點，損傷品隔離不可再用。",
+      "fact": "鋼索斷股就該汰換，不能「再撐一下」。",
+      "icon": "crane"
+    },
+    {
+      "id": "permit",
+      "cat": "cont",
+      "title": "工作許可",
+      "plain": "開始危險作業前必須申請並核准的單據；許可單上寫的，現場都要做到。",
+      "fact": "單子勾了不代表現場做了，要親眼確認。",
+      "icon": "doc"
+    },
+    {
+      "id": "hotwork",
+      "cat": "cont",
+      "title": "動火作業",
+      "plain": "焊接、切割等會產生火花或高溫的工作；動火前要清除周圍可燃物並取得許可。",
+      "fact": "火星可以飛濺到好幾公尺外。",
+      "icon": "flame"
+    },
+    {
+      "id": "toolbox",
+      "cat": "cont",
+      "title": "工具箱會議",
+      "plain": "開工前幾分鐘的安全提醒小會議，說明今天的天氣、風向與作業危害。",
+      "fact": "短短幾分鐘，可能救人一命。",
+      "icon": "people"
+    }
+  ],
+  "TERMS": [
+    {
+      "id": "ppe",
+      "term": "PPE 個人防護具",
+      "aliases": [
+        "PPE",
+        "個人防護具",
+        "防護具"
+      ],
+      "full": "Personal Protective Equipment",
+      "plain": "安全帽、護目鏡、手套、安全鞋、耳塞等保護身體的裝備。",
+      "why": "它是保護身體的最後一道防線。",
+      "icon": "helmet",
+      "card": "ppe_last"
+    },
+    {
+      "id": "lel",
+      "term": "LEL 爆炸下限",
+      "aliases": [
+        "LEL",
+        "爆炸下限"
+      ],
+      "full": "Lower Explosive Limit（爆炸下限）",
+      "plain": "可燃氣體濃到能被點燃的最低濃度。",
+      "why": "偵測器用 %LEL 顯示，數字越高越危險。",
+      "icon": "gauge",
+      "card": "lel"
+    },
+    {
+      "id": "pctlel",
+      "term": "%LEL",
+      "aliases": [
+        "%LEL"
+      ],
+      "full": "目前濃度 ÷ 爆炸下限",
+      "plain": "目前濃度佔爆炸下限的百分比；法規規定達 30% 以上時應立即讓人員退避。",
+      "why": "看到數字上升，就要先撤離、消除火源。",
+      "icon": "gauge",
+      "card": "lel"
+    },
+    {
+      "id": "psv",
+      "term": "安全閥（PSV）",
+      "aliases": [
+        "安全閥",
+        "PSV"
+      ],
+      "full": "Pressure Safety Valve",
+      "plain": "壓力太高時會自動打開洩壓的閥門，是最後一道防線。",
+      "why": "關斷安全閥，等於拆掉最後的保險。",
+      "icon": "valve",
+      "card": "psv"
+    },
+    {
+      "id": "flange",
+      "term": "法蘭",
+      "aliases": [
+        "法蘭"
+      ],
+      "full": "Flange",
+      "plain": "用螺絲把兩段管子鎖在一起的圓盤接頭。",
+      "why": "帶壓時鬆開法蘭螺絲，流體會猛烈噴出。",
+      "icon": "valve",
+      "card": null
+    },
+    {
+      "id": "control",
+      "term": "控制室",
+      "aliases": [
+        "控制室"
+      ],
+      "full": "Control Room",
+      "plain": "用電腦監看與操作全廠設備的地方。",
+      "why": "控制室掌握全廠狀況，通報後才能協調應變。",
+      "icon": "people",
+      "card": "report_first"
+    },
+    {
+      "id": "sds",
+      "term": "SDS 安全資料表",
+      "aliases": [
+        "SDS",
+        "安全資料表"
+      ],
+      "full": "Safety Data Sheet",
+      "plain": "每種化學品的說明書，寫著危害、防護與急救方式；依法要放在工作場所容易取得的地方。",
+      "why": "不知道是什麼化學品，就先查 SDS。",
+      "icon": "doc",
+      "card": "sds"
+    },
+    {
+      "id": "ghs",
+      "term": "GHS 危害圖示",
+      "aliases": [
+        "GHS 危害圖示",
+        "GHS 圖示",
+        "GHS",
+        "危害圖示"
+      ],
+      "full": "Globally Harmonized System",
+      "plain": "紅框菱形的危害標誌，例如火焰代表易燃、腐蝕圖代表會灼傷。",
+      "why": "一眼看出化學品的危害種類。",
+      "icon": "chem",
+      "card": "ghs"
+    },
+    {
+      "id": "dike",
+      "term": "防液堤",
+      "aliases": [
+        "防液堤"
+      ],
+      "full": "Dike",
+      "plain": "儲槽四周的矮牆，漏出的液體會被擋在裡面。",
+      "why": "避免外洩的液體流到廠外。",
+      "icon": "tank",
+      "card": "dike"
+    },
+    {
+      "id": "secondary",
+      "term": "二次圍堵",
+      "aliases": [
+        "二次圍堵"
+      ],
+      "full": "Secondary Containment",
+      "plain": "第一層容器漏了，還有第二層擋住。",
+      "why": "多一層保護，就多一次機會。",
+      "icon": "tank",
+      "card": "dike"
+    },
+    {
+      "id": "absorbent",
+      "term": "吸液棉",
+      "aliases": [
+        "吸液棉",
+        "溢漏處理箱"
+      ],
+      "full": "Absorbent Pads",
+      "plain": "吸收漏出液體的專用棉材。",
+      "why": "從外往內圍，不讓漏液擴散。",
+      "icon": "drop",
+      "card": "spillkit"
+    },
+    {
+      "id": "shower",
+      "term": "緊急沖淋器 / 洗眼器",
+      "aliases": [
+        "緊急沖淋洗眼器",
+        "緊急沖淋器",
+        "緊急沖淋",
+        "洗眼器",
+        "沖淋器"
+      ],
+      "full": "Emergency Shower / Eyewash",
+      "plain": "化學品噴到身上或眼睛時，用大量清水沖洗至少 15 分鐘的設備。",
+      "why": "越快沖洗，傷害越小。",
+      "icon": "shower",
+      "card": "shower"
+    },
+    {
+      "id": "windsock",
+      "term": "風向袋",
+      "aliases": [
+        "風向袋"
+      ],
+      "full": "Windsock",
+      "plain": "顯示風向的布袋，袋子飄向的那一邊就是下風處。",
+      "why": "判斷撤離方向的依據。",
+      "icon": "wind",
+      "card": "windsock"
+    },
+    {
+      "id": "upwind",
+      "term": "上風處 / 下風處",
+      "aliases": [
+        "上風處",
+        "下風處",
+        "上風",
+        "下風",
+        "側風"
+      ],
+      "full": "Upwind / Downwind",
+      "plain": "風吹來的方向是上風，氣體會往下風飄。",
+      "why": "氣體外洩時要往上風或側風撤離。",
+      "icon": "wind",
+      "card": "windsock"
+    },
+    {
+      "id": "exproof",
+      "term": "防爆電器",
+      "aliases": [
+        "防爆無線電",
+        "防爆電器",
+        "防爆"
+      ],
+      "full": "Explosion-proof",
+      "plain": "特別設計、不會產生火花點燃氣體的電器。",
+      "why": "可燃氣體區的一個小火花就可能引爆。",
+      "icon": "bolt",
+      "card": "exproof"
+    },
+    {
+      "id": "hotwork",
+      "term": "動火作業",
+      "aliases": [
+        "動火作業",
+        "動火"
+      ],
+      "full": "Hot Work",
+      "plain": "焊接、切割等會產生火花或高溫的工作。",
+      "why": "動火前要清除可燃物並取得許可。",
+      "icon": "flame",
+      "card": "hotwork"
+    },
+    {
+      "id": "pump",
+      "term": "泵浦",
+      "aliases": [
+        "泵浦"
+      ],
+      "full": "Pump",
+      "plain": "推動液體在管線中流動的機器。",
+      "why": "泵浦異常可能造成洩漏或設備損壞。",
+      "icon": "pump",
+      "card": null
+    },
+    {
+      "id": "standby",
+      "term": "備用泵",
+      "aliases": [
+        "備用泵"
+      ],
+      "full": "Standby Pump",
+      "plain": "平常待命的第二台泵浦，主泵出問題時接手。",
+      "why": "先切換備用泵，生產不中斷又安全。",
+      "icon": "pump",
+      "card": "standby"
+    },
+    {
+      "id": "coupling",
+      "term": "聯軸器",
+      "aliases": [
+        "聯軸器"
+      ],
+      "full": "Coupling",
+      "plain": "把馬達和泵浦連在一起轉動的零件。",
+      "why": "運轉中的聯軸器會捲入手指或衣物。",
+      "icon": "gear",
+      "card": null
+    },
+    {
+      "id": "bearing",
+      "term": "軸承",
+      "aliases": [
+        "軸承"
+      ],
+      "full": "Bearing",
+      "plain": "讓轉軸順暢轉動的零件，磨損時會發熱、發出異音。",
+      "why": "溫度與聲音是軸承健康的指標。",
+      "icon": "gear",
+      "card": null
+    },
+    {
+      "id": "cavitation",
+      "term": "氣蝕",
+      "aliases": [
+        "氣蝕"
+      ],
+      "full": "Cavitation",
+      "plain": "泵浦入口壓力不夠，液體裡產生氣泡又破掉，聲音像在抽碎石。",
+      "why": "會把泵浦葉輪打出坑洞。",
+      "icon": "pump",
+      "card": "cavitation"
+    },
+    {
+      "id": "loto",
+      "term": "LOTO 上鎖掛牌",
+      "aliases": [
+        "上鎖掛牌",
+        "LOTO"
+      ],
+      "full": "Lockout / Tagout",
+      "plain": "維修前停止機器運轉、上鎖並設置標示，防止有人誤啟動。",
+      "why": "鎖住所有能量，才能安全維修。",
+      "icon": "lock",
+      "card": "loto"
+    },
+    {
+      "id": "permit",
+      "term": "工作許可",
+      "aliases": [
+        "工作許可",
+        "許可單",
+        "許可證"
+      ],
+      "full": "Work Permit",
+      "plain": "開始危險作業前必須申請並核准的單據。",
+      "why": "許可單上寫的，現場都要做到。",
+      "icon": "doc",
+      "card": "permit"
+    },
+    {
+      "id": "toolbox",
+      "term": "工具箱會議",
+      "aliases": [
+        "工具箱會議"
+      ],
+      "full": "Toolbox Meeting",
+      "plain": "開工前幾分鐘的安全提醒小會議。",
+      "why": "提醒今天的風向與危害。",
+      "icon": "people",
+      "card": "toolbox"
+    },
+    {
+      "id": "refuge",
+      "term": "退避權",
+      "aliases": [
+        "退避權"
+      ],
+      "full": "Right to Withdraw",
+      "plain": "發現有立即發生危險之虞時，勞工可在不危及他人下自行停止作業、退避到安全場所並向主管報告，雇主不得因此處罰（職業安全衛生法第18條）。",
+      "why": "保護自己是法律賦予的權利。",
+      "icon": "shield",
+      "card": "refuge"
+    },
+    {
+      "id": "muster",
+      "term": "緊急集合點",
+      "aliases": [
+        "緊急集合點",
+        "集合點"
+      ],
+      "full": "Muster Point",
+      "plain": "疏散時大家集合、點名的地方。",
+      "why": "清點人數，確認沒有人留在現場。",
+      "icon": "people",
+      "card": "muster"
+    },
+    {
+      "id": "estop",
+      "term": "急停按鈕",
+      "aliases": [
+        "急停按鈕",
+        "急停"
+      ],
+      "full": "Emergency Stop",
+      "plain": "機器上紅色的蕈狀大按鈕，一按機器立刻停止。",
+      "why": "有人被捲夾時，先停機再救人。",
+      "icon": "stop",
+      "card": "estop"
+    },
+    {
+      "id": "firealarm",
+      "term": "火警發信機",
+      "aliases": [
+        "火警發信機"
+      ],
+      "full": "Manual Fire Alarm",
+      "plain": "牆上紅色的按鈕盒，按下去會發出火警警報。",
+      "why": "讓全廠的人都知道要應變。",
+      "icon": "bell",
+      "card": "selffire"
+    },
+    {
+      "id": "extinguisher",
+      "term": "滅火器種類",
+      "aliases": [
+        "滅火器"
+      ],
+      "full": "Fire Extinguisher",
+      "plain": "常見有 ABC 乾粉、二氧化碳、泡沫、潔淨（海龍替代品）滅火器，各適合不同類別的火災。",
+      "why": "選錯滅火器可能讓火更大或感電。",
+      "icon": "ext",
+      "card": "fireclass"
+    },
+    {
+      "id": "pass",
+      "term": "拉瞄壓掃",
+      "aliases": [
+        "拉瞄壓掃"
+      ],
+      "full": "Pull, Aim, Squeeze, Sweep",
+      "plain": "滅火器口訣：拉開安全插梢、握住皮管瞄準火源底部、把握把壓到底、左右掃射。",
+      "why": "瞄準火源底部才有效。",
+      "icon": "ext",
+      "card": "pass"
+    },
+    {
+      "id": "selfheat",
+      "term": "蓄熱自燃",
+      "aliases": [
+        "蓄熱自燃",
+        "蓄熱"
+      ],
+      "full": "Spontaneous Heating",
+      "plain": "物料堆積時熱散不出去，溫度越來越高，最後自己燒起來。",
+      "why": "廢料、油布要妥善存放、定期清理。",
+      "icon": "flame",
+      "card": "selfheat"
+    },
+    {
+      "id": "static",
+      "term": "靜電接地",
+      "aliases": [
+        "靜電接地",
+        "靜電"
+      ],
+      "full": "Static Grounding",
+      "plain": "把設備或容器接地，讓靜電導走，不會產生火花。",
+      "why": "可燃液體灌注時的必要措施。",
+      "icon": "bolt",
+      "card": "static"
+    },
+    {
+      "id": "seal",
+      "term": "軸封",
+      "aliases": [
+        "軸封"
+      ],
+      "full": "Shaft Seal",
+      "plain": "泵浦轉軸穿出外殼處的密封零件，壞了液體會從這裡漏出。",
+      "why": "軸封滴漏是洩漏的常見來源。",
+      "icon": "pump",
+      "card": null
+    },
+    {
+      "id": "hll",
+      "term": "高液位警報",
+      "aliases": [
+        "高液位警報"
+      ],
+      "full": "High Level Alarm",
+      "plain": "槽內液體快要滿出來時響起的警報。",
+      "why": "聽到警報要立即停止灌裝。",
+      "icon": "bell",
+      "card": null
+    },
+    {
+      "id": "vfd",
+      "term": "變頻器",
+      "aliases": [
+        "變頻器"
+      ],
+      "full": "Variable Frequency Drive",
+      "plain": "控制馬達轉速的電氣設備，過熱時會自動跳脫停機。",
+      "why": "過熱是老化或散熱不良的徵兆。",
+      "icon": "bolt",
+      "card": "vfd"
+    },
+    {
+      "id": "breaker",
+      "term": "斷路器",
+      "aliases": [
+        "斷路器"
+      ],
+      "full": "Circuit Breaker",
+      "plain": "電流異常時自動切斷電源的開關，俗稱「跳電」。",
+      "why": "跳脫後不可反覆重新送電。",
+      "icon": "bolt",
+      "card": "breaker"
+    },
+    {
+      "id": "arc",
+      "term": "電弧",
+      "aliases": [
+        "電弧"
+      ],
+      "full": "Arc Flash",
+      "plain": "電流穿過空氣形成的強烈閃光與高溫，可能造成嚴重灼傷。",
+      "why": "冒煙的電盤不要開門。",
+      "icon": "arc",
+      "card": "arc"
+    },
+    {
+      "id": "pm",
+      "term": "預防保養",
+      "aliases": [
+        "預防保養"
+      ],
+      "full": "Preventive Maintenance",
+      "plain": "設備還沒壞之前就定期檢查、更換零件。",
+      "why": "把小問題擋在事故之前。",
+      "icon": "gear",
+      "card": "pm"
+    },
+    {
+      "id": "thermal",
+      "term": "熱像儀",
+      "aliases": [
+        "熱像儀"
+      ],
+      "full": "Thermal Camera",
+      "plain": "能把溫度變成彩色畫面的相機，可找出過熱的地方。",
+      "why": "不用碰觸就能發現異常。",
+      "icon": "thermo",
+      "card": "thermal"
+    },
+    {
+      "id": "contractor",
+      "term": "承攬商",
+      "aliases": [
+        "承攬商",
+        "承攬管理",
+        "承攬"
+      ],
+      "full": "Contractor",
+      "plain": "公司請來做維修、施工等工作的外部廠商；交付工作前公司要先做風險評估並告知危害。",
+      "why": "共同作業時，安全是大家的事。",
+      "icon": "people",
+      "card": "contractor"
+    },
+    {
+      "id": "harness",
+      "term": "安全帶",
+      "aliases": [
+        "全身背負式安全帶",
+        "安全帶"
+      ],
+      "full": "Safety Harness",
+      "plain": "高度 2 公尺以上有墜落之虞的作業必須使用；屋頂、施工架組拆等作業要用全身背負式安全帶。",
+      "why": "墜落是最常見的重大職災之一。",
+      "icon": "shield",
+      "card": "harness"
+    },
+    {
+      "id": "lifting",
+      "term": "吊掛作業",
+      "aliases": [
+        "吊掛作業",
+        "吊舉物",
+        "吊掛"
+      ],
+      "full": "Rigging / Lifting",
+      "plain": "吊車吊東西時，要防止人員進入吊舉物下方。",
+      "why": "吊物掉落時沒有閃避的時間。",
+      "icon": "crane",
+      "card": "lifting"
+    },
+    {
+      "id": "forklift",
+      "term": "堆高機作業安全",
+      "aliases": [
+        "堆高機"
+      ],
+      "full": "Forklift Safety",
+      "plain": "作業時除座位外不得載人、每天作業前要檢點，荷重 1 公噸以上要由受過訓練的人員操作。",
+      "why": "行人要走人行道，遠離作業範圍。",
+      "icon": "forklift",
+      "card": "forklift"
+    },
+    {
+      "id": "nearmiss",
+      "term": "虛驚事件",
+      "aliases": [
+        "虛驚事件",
+        "虛驚"
+      ],
+      "full": "Near Miss",
+      "plain": "差一點就出事的狀況，也要回報，因為它是事故的預告。",
+      "why": "每一次虛驚都是免費的教訓。",
+      "icon": "bell",
+      "card": "nearmiss"
+    },
+    {
+      "id": "burn",
+      "term": "沖脫泡蓋送",
+      "aliases": [
+        "沖脫泡蓋送"
+      ],
+      "full": "Burn First Aid",
+      "plain": "燙傷處理口訣：用流動冷水沖約 15–30 分鐘、在水中脫去衣物、泡冷水、蓋上乾淨布、送醫。",
+      "why": "降溫越快，傷害越小。",
+      "icon": "water",
+      "card": "burn"
+    },
+    {
+      "id": "cpr",
+      "term": "CPR 心肺復甦術",
+      "aliases": [
+        "CPR",
+        "心肺復甦術"
+      ],
+      "full": "Cardiopulmonary Resuscitation",
+      "plain": "心跳呼吸停止時，用胸部按壓維持腦部和器官血液循環的急救技術。",
+      "why": "每延遲一分鐘，存活率就下降。",
+      "icon": "heart",
+      "card": "cpr"
+    },
+    {
+      "id": "kkye",
+      "term": "叫叫壓電",
+      "aliases": [
+        "叫叫壓電"
+      ],
+      "full": "民眾版 CPR 口訣",
+      "plain": "叫（拍雙肩呼喚確認意識）、叫（大聲呼救、打 119、拿 AED）、壓（用力快速壓胸）、電（使用 AED）。",
+      "why": "記住口訣，緊急時才不會慌。",
+      "icon": "heart",
+      "card": "cpr"
+    },
+    {
+      "id": "aed",
+      "term": "AED",
+      "aliases": [
+        "AED"
+      ],
+      "full": "Automated External Defibrillator",
+      "plain": "自動體外心臟電擊去顫器，會用語音一步步教你操作，口訣「開、貼、插、電」。",
+      "why": "越早電擊，救回的機會越大。",
+      "icon": "aed",
+      "card": "aed"
+    },
+    {
+      "id": "r302",
+      "term": "30:2",
+      "aliases": [
+        "30:2"
+      ],
+      "full": "壓胸與人工呼吸比例",
+      "plain": "受過訓練的人做 CPR 時，每壓胸 30 下接著做 2 次人工呼吸；未受訓的民眾只壓胸即可。",
+      "why": "不會人工呼吸也沒關係，持續壓胸最重要。",
+      "icon": "heart",
+      "card": "cpr"
+    },
+    {
+      "id": "bleed",
+      "term": "直接加壓止血",
+      "aliases": [
+        "直接加壓止血",
+        "直接加壓"
+      ],
+      "full": "Direct Pressure",
+      "plain": "用手或敷料直接用力壓住傷口，持續不放，直到血止住或救護人員接手。",
+      "why": "不要中途放開察看。",
+      "icon": "bandage",
+      "card": "pressure"
+    },
+    {
+      "id": "tourniquet",
+      "term": "止血帶",
+      "aliases": [
+        "止血帶"
+      ],
+      "full": "Tourniquet",
+      "plain": "四肢大出血、直接加壓止不住時使用，綁緊到血止住。",
+      "why": "是直接加壓無效時的下一步。",
+      "icon": "bandage",
+      "card": "pressure"
+    },
+    {
+      "id": "fireclass",
+      "term": "火災分類",
+      "aliases": [
+        "火災分類",
+        "火災類別"
+      ],
+      "full": "Fire Classes",
+      "plain": "A 普通、B 油類、C 電氣、D 金屬火災，不同類別要用不同滅火器。",
+      "why": "先判斷類別，再選滅火器。",
+      "icon": "ext",
+      "card": "fireclass"
+    },
+    {
+      "id": "tetra",
+      "term": "燃燒四面體",
+      "aliases": [
+        "燃燒四面體"
+      ],
+      "full": "Fire Tetrahedron",
+      "plain": "燃燒需要可燃物、助燃物（氧氣）、熱能、連鎖反應，拿掉任一個就能滅火。",
+      "why": "四種滅火法：隔離、窒息、冷卻、抑制。",
+      "icon": "flame",
+      "card": "tetra"
+    },
+    {
+      "id": "abc",
+      "term": "ABC 乾粉滅火器",
+      "aliases": [
+        "ABC 乾粉滅火器",
+        "ABC 乾粉"
+      ],
+      "full": "ABC Dry Powder",
+      "plain": "最常見的滅火器，A、B、C 類火災都適用。",
+      "why": "廠內最常見，要知道放在哪。",
+      "icon": "ext",
+      "card": "fireclass"
+    },
+    {
+      "id": "hydrant",
+      "term": "室內消防栓",
+      "aliases": [
+        "室內消防栓",
+        "消防栓"
+      ],
+      "full": "Indoor Fire Hydrant",
+      "plain": "牆上的消防水帶箱，需 2 人操作，口訣「按、開、拿、拉、轉」；水壓反作用力大，要握緊瞄子。",
+      "why": "火勢較大時的滅火設備。",
+      "icon": "water",
+      "card": "hydrant"
+    },
+    {
+      "id": "selffire",
+      "term": "自衛消防編組",
+      "aliases": [
+        "自衛消防編組"
+      ],
+      "full": "Fire Brigade Organization",
+      "plain": "依消防法規，員工分組負責滅火、通報、避難引導；50 人以上還要加上安全防護與救護。",
+      "why": "每個人都知道自己的任務。",
+      "icon": "people",
+      "card": "selffire"
+    },
+    {
+      "id": "autocheck",
+      "term": "自動檢查",
+      "aliases": [
+        "自動檢查"
+      ],
+      "full": "Self-inspection",
+      "plain": "依法對機械、設備與作業定期或作業前做的檢查，異常要立即處理並記錄。",
+      "why": "要實際操作確認，不能看一眼就打勾。",
+      "icon": "doc",
+      "card": "autocheck"
+    },
+    {
+      "id": "precheck",
+      "term": "作業前檢點",
+      "aliases": [
+        "每日作業前檢點",
+        "作業前檢點"
+      ],
+      "full": "Pre-use Inspection",
+      "plain": "每天開始使用設備前的檢查，例如堆高機的制動器、控制裝置、儀表。",
+      "why": "沒操作就打勾等於沒檢查。",
+      "icon": "doc",
+      "card": "autocheck"
+    },
+    {
+      "id": "occacc",
+      "term": "職業災害",
+      "aliases": [
+        "職業災害",
+        "職災"
+      ],
+      "full": "Occupational Accident",
+      "plain": "工作時因設備、作業或環境造成的傷病。",
+      "why": "發生後要保留現場、調查原因。",
+      "icon": "cross",
+      "card": "afteracc"
+    },
+    {
+      "id": "hazpermit",
+      "term": "危險性工作許可",
+      "aliases": [
+        "危險性工作許可"
+      ],
+      "full": "Hazardous Work Permit",
+      "plain": "動火、高處等危險作業須先簽核許可才能開始。",
+      "why": "許可是作業前的最後檢查。",
+      "icon": "doc",
+      "card": "permit"
+    }
+  ],
+  "ZONES": {
+    "locker": {
+      "name": "更衣室與門禁閘門",
+      "x": 0,
+      "z": 35
+    },
+    "control": {
+      "name": "控制室",
+      "x": -25,
+      "z": 20
+    },
+    "elec": {
+      "name": "配電室",
+      "x": -5,
+      "z": 18
+    },
+    "reactor": {
+      "name": "反應器區",
+      "x": 20,
+      "z": 10
+    },
+    "maint": {
+      "name": "維修工作區",
+      "x": 30,
+      "z": 28
+    },
+    "tank": {
+      "name": "儲槽區",
+      "x": 25,
+      "z": -20
+    },
+    "pump": {
+      "name": "泵浦房",
+      "x": -20,
+      "z": -10
+    },
+    "warehouse": {
+      "name": "包裝倉庫",
+      "x": 8,
+      "z": -12
+    },
+    "unload": {
+      "name": "卸料區",
+      "x": -25,
+      "z": -30
+    },
+    "muster": {
+      "name": "緊急集合點",
+      "x": 0,
+      "z": -35
+    }
+  },
+  "LOCS": {
+    "reactor": {
+      "zone": "reactor",
+      "p": [
+        20,
+        4.4
+      ],
+      "focus": [
+        19.8,
+        1.9,
+        6.1
+      ],
+      "cam": [
+        17.6,
+        3.3,
+        1.4
+      ],
+      "fx": [
+        21.8,
+        4.7,
+        6.2
+      ],
+      "npc": [
+        21.5,
+        4.2
+      ]
+    },
+    "tankValve": {
+      "zone": "tank",
+      "p": [
+        24.5,
+        -12.4
+      ],
+      "focus": [
+        21.4,
+        0.9,
+        -14.8
+      ],
+      "cam": [
+        26.2,
+        4.2,
+        -8.6
+      ],
+      "fx": [
+        21,
+        0.7,
+        -14.6
+      ],
+      "npc": [
+        22.8,
+        -13.2
+      ]
+    },
+    "tanker": {
+      "zone": "unload",
+      "p": [
+        -24,
+        -24.8
+      ],
+      "focus": [
+        -26.6,
+        1.5,
+        -26.6
+      ],
+      "cam": [
+        -21.2,
+        3.6,
+        -22.2
+      ],
+      "fx": [
+        -26,
+        1.2,
+        -26.2
+      ],
+      "npc": [
+        -24.6,
+        -23.6
+      ]
+    },
+    "pump": {
+      "zone": "pump",
+      "p": [
+        -20,
+        -7.6
+      ],
+      "focus": [
+        -20,
+        0.8,
+        -10
+      ],
+      "cam": [
+        -18.2,
+        3.1,
+        -5
+      ],
+      "fx": [
+        -20,
+        0.2,
+        -10
+      ],
+      "npc": [
+        -21.8,
+        -7.9
+      ]
+    },
+    "drums": {
+      "zone": "unload",
+      "p": [
+        -22,
+        -30
+      ],
+      "focus": [
+        -23.2,
+        0.4,
+        -32
+      ],
+      "cam": [
+        -19.6,
+        3.7,
+        -27
+      ],
+      "fx": [
+        -22.6,
+        0.1,
+        -31.1
+      ],
+      "npc": [
+        -20.6,
+        -29.2
+      ],
+      "fire": [
+        -23.5,
+        0.95,
+        -32.4
+      ]
+    },
+    "tankSpill": {
+      "zone": "tank",
+      "p": [
+        24.5,
+        -12.4
+      ],
+      "focus": [
+        22.4,
+        0.3,
+        -14.4
+      ],
+      "cam": [
+        26.4,
+        4.4,
+        -8.8
+      ],
+      "fx": [
+        22.4,
+        0.1,
+        -14.2
+      ],
+      "npc": [
+        21.2,
+        -15.4
+      ]
+    },
+    "elec": {
+      "zone": "elec",
+      "p": [
+        -5,
+        23.1
+      ],
+      "focus": [
+        -5,
+        1.4,
+        20.8
+      ],
+      "cam": [
+        -2.6,
+        3.3,
+        26
+      ],
+      "fx": [
+        -5,
+        2.3,
+        21.2
+      ],
+      "npc": [
+        -6.6,
+        22.4
+      ],
+      "fire": [
+        -5,
+        1,
+        21.35
+      ]
+    },
+    "warehouse": {
+      "zone": "warehouse",
+      "p": [
+        8,
+        -7.7
+      ],
+      "focus": [
+        7.4,
+        0.9,
+        -11
+      ],
+      "cam": [
+        10.2,
+        3.4,
+        -5.1
+      ],
+      "fx": [
+        12.6,
+        1.4,
+        -13.2
+      ],
+      "npc": [
+        6.6,
+        -9.4
+      ],
+      "fire": [
+        13,
+        1.95,
+        -13.4
+      ]
+    },
+    "forkLane": {
+      "zone": "warehouse",
+      "p": [
+        4.2,
+        -15.7
+      ],
+      "focus": [
+        3.4,
+        0.6,
+        -17.6
+      ],
+      "cam": [
+        6.6,
+        3.4,
+        -12.6
+      ],
+      "fx": [
+        3.4,
+        0.2,
+        -17.6
+      ],
+      "npc": [
+        3.2,
+        -17.2
+      ]
+    },
+    "maint": {
+      "zone": "maint",
+      "p": [
+        29.5,
+        27.2
+      ],
+      "focus": [
+        29.6,
+        1.3,
+        30.4
+      ],
+      "cam": [
+        31.6,
+        3.3,
+        23.6
+      ],
+      "fx": [
+        28.4,
+        0.6,
+        29.6
+      ],
+      "npc": [
+        28.6,
+        29.6
+      ]
+    }
+  },
+  "CASES": {
+    "loto": {
+      "src": "《作業前中後自動檢查》教材",
+      "cause": "停電進行配線作業後沒有上鎖掛牌，他人誤送電，作業者碰觸帶電端子感電。",
+      "fix": "斷電後立即上鎖掛牌並簽名。"
+    },
+    "sling": {
+      "src": "《作業前中後自動檢查》教材",
+      "cause": "吊掛用鋼索已有斷股仍繼續使用，作業中斷裂，吊物擺盪撞到旁人。",
+      "fix": "吊物下方禁止人員進入；檢點吊具，損傷品隔離不可再用。"
+    },
+    "trigger": {
+      "src": "《作業前中後自動檢查》教材",
+      "cause": "水刀槍的安全扳機被膠帶纏住而失效，脫手後割傷作業者。",
+      "fix": "安全裝置不得拆除或使其失效；確實執行自動檢查。"
+    },
+    "weld": {
+      "src": "《作業前中後自動檢查》教材",
+      "cause": "電焊作業未妥善接地，起弧損傷升降機鋼索，導致鋼索斷裂。",
+      "fix": "電焊作業確實接地並實施自動檢查。"
+    }
+  },
+  "EVENTS": [
+    {
+      "id": "pressure",
+      "title": "管線壓力異常升高",
+      "concept": "操作要平穩，絕不關斷安全閥",
+      "variants": [
+        {
+          "id": "blockage",
+          "desc": "反應器出口管線壓力持續上升",
+          "loc": "reactor"
+        },
+        {
+          "id": "filter",
+          "desc": "過濾器壓差升高，管線壓力往上爬",
+          "loc": "reactor"
+        },
+        {
+          "id": "cooling",
+          "desc": "冷卻水中斷，反應器溫度與壓力一起上升",
+          "loc": "reactor",
+          "minRank": 1
+        },
+        {
+          "id": "valve",
+          "desc": "下游閥門被誤關，管線壓力快速上升",
+          "loc": "reactor",
+          "minRank": 1
+        }
+      ],
+      "steps": [
+        {
+          "type": "single",
+          "prompt": "壓力錶指針正往紅區移動。你第一步要做什麼？",
+          "hint": "先確定問題是不是真的。",
+          "options": [
+            {
+              "text": "比對現場壓力錶與控制室讀數，確認是不是真的",
+              "grade": "correct",
+              "feedback": "對！先確認狀況再行動，避免誤判。"
+            },
+            {
+              "text": "用扳手敲敲壓力錶，看會不會恢復",
+              "grade": "wrong",
+              "feedback": "敲打可能損壞儀表，也無法確認真實壓力。"
+            },
+            {
+              "text": "應該是儀表壞了，先去巡別的地方",
+              "grade": "wrong",
+              "feedback": "把異常當成儀表故障而走開，可能錯過真正的超壓。"
+            },
+            {
+              "text": "爬上管線架，靠近安全閥看看",
+              "grade": "danger",
+              "feedback": "安全閥隨時可能起跳噴出高壓流體，靠近非常危險。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "讀數確認：壓力真的在上升。接下來呢？",
+          "hint": "控制室需要知道哪三件事？",
+          "options": [
+            {
+              "text": "用無線電通報控制室：地點、讀數、現象",
+              "grade": "correct",
+              "feedback": "通報要說清楚地點、讀數、現象，控制室才能判斷。"
+            },
+            {
+              "text": "想先自己搞定，等處理好再回報",
+              "grade": "wrong",
+              "feedback": "延誤控制室判斷，錯過調整整個製程的時機。"
+            },
+            {
+              "text": "傳訊息到群組問大家怎麼辦",
+              "grade": "wrong",
+              "feedback": "群組訊息不一定有人即時看到，緊急狀況要直接通報控制室。"
+            },
+            {
+              "text": "只跟控制室說「反應器怪怪的」",
+              "grade": "ok",
+              "feedback": "有通報很好，但要說清楚地點、讀數與現象，控制室才不用再問一次。"
+            }
+          ]
+        },
+        {
+          "type": "minigame",
+          "game": "pressure",
+          "prompt": "控制室指示：關小上游進料閥、降低進料，把壓力穩在綠區。",
+          "hint": "小幅度、慢慢轉；看到指針回落就停手。",
+          "feedback": {
+            "correct": "壓力穩住了！平穩操作就是關鍵。",
+            "ok": "壓力最後穩住了，但中途衝進紅區。下次轉慢一點、提早反應。",
+            "wrong": "壓力沒有及時穩住。操作要平穩，邊看錶邊小幅調整。",
+            "danger": "關斷安全閥等於拆掉最後一道防線！安全閥前後的停止閥平時必須全開，只有維修時才可關閉。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "壓力開始回穩，安全閥附近還在嘶嘶作響。現在你該？",
+          "hint": "安全閥出口是最危險的位置。",
+          "options": [
+            {
+              "text": "退到安全距離，攔住想靠近的同事，等壓力回穩",
+              "grade": "correct",
+              "feedback": "對！保持距離、管制現場，等確認回穩。"
+            },
+            {
+              "text": "站在安全閥出口旁邊盯著看",
+              "grade": "wrong",
+              "feedback": "安全閥出口可能突然噴出高壓流體，絕對不要站在出口方向。"
+            },
+            {
+              "text": "既然穩住了，馬上回去繼續巡檢",
+              "grade": "ok",
+              "feedback": "可以，但更好的做法是留在安全距離外管制，直到確認回穩。"
+            }
+          ]
+        }
+      ],
+      "accident": "安全閥被關斷或處置延誤，管線超壓破裂，全廠停工 3 天",
+      "why": "真實工廠中，關斷安全閥是重大超壓事故的常見原因之一。",
+      "cards": [
+        "psv",
+        "report_first"
+      ],
+      "key": 1
+    },
+    {
+      "id": "gas",
+      "title": "可燃氣體濃度上升",
+      "concept": "往上風處走，不穿越氣體",
+      "variants": [
+        {
+          "id": "tankValve",
+          "desc": "氣體偵測器警報：儲槽閥門附近可燃氣體濃度上升",
+          "loc": "tankValve"
+        },
+        {
+          "id": "tanker",
+          "desc": "氣體偵測器警報：槽車接頭附近可燃氣體濃度上升",
+          "loc": "tanker"
+        }
+      ],
+      "steps": [
+        {
+          "type": "direction",
+          "prompt": "氣體偵測器警報響起！抬頭看風向袋，你要往哪個方向撤離？",
+          "hint": "早上工具箱會議說：今天吹{windName}風。風從{windName}方吹來。",
+          "feedback": {
+            "correct": "對！往上風或側風走，氣體不會跟過來。",
+            "wrong": "那是下風處，氣體會跟著飄過來！風向袋飄向的那一邊就是下風處。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "撤離途中，你發現附近還有人在用電器、做動火作業。你要？",
+          "hint": "想想看什麼東西可能變成點火源。",
+          "options": [
+            {
+              "text": "不操作任何電器開關、不用一般手機，並要求附近停止動火作業",
+              "grade": "correct",
+              "feedback": "消除火源！可燃氣體區的一個小火花都可能引燃。"
+            },
+            {
+              "text": "打開照明燈，看清楚洩漏在哪",
+              "grade": "danger",
+              "feedback": "開關電燈可能產生火花，在可燃氣體中非常危險。"
+            },
+            {
+              "text": "用一般手機打電話叫人來幫忙",
+              "grade": "danger",
+              "feedback": "一般手機不是防爆電器，可能成為點火源。"
+            },
+            {
+              "text": "請動火作業的同事做完這一段再停",
+              "grade": "wrong",
+              "feedback": "可燃氣體正在擴散，動火作業必須立即停止。"
+            }
+          ]
+        },
+        {
+          "type": "minigame",
+          "game": "evacuate",
+          "prompt": "你已用防爆無線電通報控制室。附近有 3 名作業員愣在原地——帶他們到上風處的臨時集合點！",
+          "hint": "繞開黃色氣霧，別走穿過氣霧的捷徑。",
+          "feedback": {
+            "correct": "所有人都安全撤到上風處了！",
+            "ok": "有人沒帶到，或你曾經走進氣霧。下次規劃路線，繞開氣霧。",
+            "wrong": "撤離失敗：有人留在現場，或你在氣霧中停留太久。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "大家都安全了。洩漏點還在漏，你要？",
+          "hint": "不獨自冒險。",
+          "options": [
+            {
+              "text": "等穿戴防護、攜帶氣體偵測器的應變人員處理",
+              "grade": "correct",
+              "feedback": "不獨自冒險！交給有裝備的應變人員。"
+            },
+            {
+              "text": "自己一個人靠近找漏點",
+              "grade": "wrong",
+              "feedback": "單獨靠近洩漏點，萬一濃度升高沒有人能救你。"
+            },
+            {
+              "text": "戴上一般口罩，過去把閥門關起來",
+              "grade": "danger",
+              "feedback": "一般口罩擋不住氣體，可燃氣體也可能隨時被點燃。"
+            }
+          ]
+        }
+      ],
+      "accident": "可燃氣體持續擴散、濃度超過警戒，全廠緊急停車疏散，停工 5 天",
+      "why": "可燃氣體外洩時，往下風走或製造火花，是讓小洩漏變成大事故的關鍵。",
+      "cards": [
+        "lel",
+        "windsock",
+        "exproof",
+        "muster"
+      ],
+      "key": 2
+    },
+    {
+      "id": "pump",
+      "title": "泵浦異常震動",
+      "concept": "用安全方式觀察；維修前鎖住所有能量",
+      "variants": [
+        {
+          "id": "bearing",
+          "desc": "泵浦 P-101B 震動變大，還有高頻異音",
+          "loc": "pump",
+          "sound": "bearing"
+        },
+        {
+          "id": "cavitation",
+          "desc": "泵浦 P-101B 發出像抽碎石的劈啪聲，出口壓力不穩",
+          "loc": "pump",
+          "sound": "cavitation"
+        },
+        {
+          "id": "bolts",
+          "desc": "泵浦 P-101B 整台在晃，地腳螺絲好像鬆了",
+          "loc": "pump",
+          "minRank": 1
+        }
+      ],
+      "steps": [
+        {
+          "type": "multi",
+          "prompt": "你到了泵浦旁。要用哪些方式觀察？（複選）",
+          "hint": "只用不需要碰觸轉動部位的方法。",
+          "options": [
+            {
+              "text": "聽異音",
+              "grade": "correct",
+              "feedback": "",
+              "req": true
+            },
+            {
+              "text": "用測溫槍量軸承溫度",
+              "grade": "correct",
+              "feedback": "",
+              "req": true
+            },
+            {
+              "text": "看有無洩漏",
+              "grade": "correct",
+              "feedback": "",
+              "req": true
+            },
+            {
+              "text": "伸手摸運轉中的聯軸器，感覺震動",
+              "grade": "danger",
+              "feedback": "運轉中的聯軸器會捲入手指，絕對不可以碰！"
+            },
+            {
+              "text": "拆下護罩看裡面",
+              "grade": "wrong",
+              "feedback": "拆下護罩會讓轉動部位外露，運轉中不可拆。"
+            }
+          ],
+          "feedback": {
+            "correct": "對！用安全的方式觀察：聽、量、看。"
+          }
+        },
+        {
+          "type": "minigame",
+          "game": "listen",
+          "only": [
+            "bearing",
+            "cavitation"
+          ],
+          "noPenalty": true,
+          "prompt": "仔細聽泵浦的聲音，選出相符的一段。",
+          "hint": "軸承磨損是尖銳的高頻嘶聲；氣蝕像在抽碎石。",
+          "feedback": {
+            "correct": "答對了！聽聲音就能初步判斷問題。",
+            "ok": "不太對，不過沒關係，聽音辨病需要經驗。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "異常確認了。下一步？",
+          "hint": "有沒有辦法不中斷生產又安全？",
+          "options": [
+            {
+              "text": "通報控制室，依指示啟動備用泵，再停下異常泵",
+              "grade": "correct",
+              "feedback": "先切換備用泵，生產不中斷又能安全處理。"
+            },
+            {
+              "text": "直接按急停",
+              "grade": "ok",
+              "feedback": "這樣是安全的，但會影響生產。先通報並切換備用泵會更好。"
+            },
+            {
+              "text": "繼續運轉，等下班再處理",
+              "grade": "wrong",
+              "feedback": "震動會越來越嚴重，可能造成軸封破裂洩漏。"
+            }
+          ]
+        },
+        {
+          "type": "minigame",
+          "game": "loto",
+          "prompt": "維修前要上鎖掛牌：依正確順序隔離所有能量。",
+          "hint": "停機 → 關閥 → 斷電上鎖 → 釋放殘壓。",
+          "feedback": {
+            "correct": "一次全對！所有能量都隔離了。",
+            "ok": "完成了，但中途有順序錯誤。記住口訣：停、關、鎖、洩。",
+            "wrong": "上鎖掛牌沒有正確完成，維修中可能被誤啟動。",
+            "danger": "沒上鎖就開始維修，機器隨時可能被誤啟動！"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "能量都隔離好了。接下來？",
+          "hint": "維修要交給誰？",
+          "options": [
+            {
+              "text": "開立工作許可，交給維修人員",
+              "grade": "correct",
+              "feedback": "對！依程序交接，維修人員也要確認上鎖狀態。"
+            },
+            {
+              "text": "自己拿工具開始修",
+              "grade": "wrong",
+              "feedback": "維修需要合格人員與工作許可，自己動手可能漏掉危害。"
+            },
+            {
+              "text": "把鎖頭先拿掉，方便維修人員作業",
+              "grade": "danger",
+              "feedback": "鎖頭由上鎖的人保管，拿掉等於讓機器可能被誤啟動。"
+            }
+          ]
+        }
+      ],
+      "accident": "泵浦在維修中被誤啟動，聯軸器捲入工具，設備嚴重損壞，停工 2 天",
+      "why": "真實工廠中，維修前沒有確實上鎖掛牌，是捲夾與感電事故的主要原因之一。",
+      "cards": [
+        "loto",
+        "standby",
+        "cavitation"
+      ],
+      "caseKey": "loto",
+      "key": 3
+    },
+    {
+      "id": "spill",
+      "title": "化學品洩漏",
+      "concept": "先護住水溝，再由外往內圍",
+      "variants": [
+        {
+          "id": "hcl",
+          "desc": "地上有一灘淡黃色液體，桶身貼著腐蝕性標示",
+          "chemical": "鹽酸",
+          "hazard": "腐蝕性",
+          "color": 15917194,
+          "ghs": [
+            "腐蝕"
+          ],
+          "loc": [
+            "drums",
+            "tankSpill"
+          ]
+        },
+        {
+          "id": "naoh",
+          "desc": "地上有一灘透明帶藍的液體，桶身貼著腐蝕性標示",
+          "chemical": "氫氧化鈉",
+          "hazard": "腐蝕性",
+          "color": 10475775,
+          "ghs": [
+            "腐蝕"
+          ],
+          "loc": [
+            "drums",
+            "tankSpill"
+          ]
+        },
+        {
+          "id": "meoh",
+          "desc": "地上有一灘透明液體，聞起來有酒精味",
+          "chemical": "甲醇",
+          "hazard": "易燃、有毒",
+          "color": 15267064,
+          "ghs": [
+            "易燃",
+            "有毒"
+          ],
+          "loc": [
+            "drums",
+            "tankSpill"
+          ],
+          "resp": true
+        },
+        {
+          "id": "overflow",
+          "desc": "槽車灌裝時高液位警報響起，甲醇從人孔溢出",
+          "chemical": "甲醇",
+          "hazard": "易燃、有毒",
+          "color": 15267064,
+          "ghs": [
+            "易燃",
+            "有毒"
+          ],
+          "loc": "tanker",
+          "resp": true,
+          "minRank": 1
+        }
+      ],
+      "steps": [
+        {
+          "type": "single",
+          "not": [
+            "overflow"
+          ],
+          "prompt": "{source}，{desc}。你要怎麼確認它是什麼？",
+          "hint": "每種化學品都有說明書。",
+          "options": [
+            {
+              "text": "看桶身標示與 GHS 圖示，查 SDS",
+              "grade": "correct",
+              "feedback": "SDS 會告訴你危害、防護與處理方式。"
+            },
+            {
+              "text": "湊近聞聞看是什麼味道",
+              "grade": "danger",
+              "feedback": "有些化學品蒸氣有毒或具腐蝕性，絕對不要聞。"
+            },
+            {
+              "text": "用手指沾一點看看",
+              "grade": "danger",
+              "feedback": "腐蝕性化學品會立刻灼傷皮膚。"
+            },
+            {
+              "text": "問路過的同事知不知道",
+              "grade": "wrong",
+              "feedback": "同事不一定知道，標示與 SDS 才是正確資訊來源。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "overflow"
+          ],
+          "prompt": "高液位警報響起，甲醇正從槽車人孔溢出！你第一步？",
+          "hint": "先讓源頭停止。",
+          "options": [
+            {
+              "text": "立即停止灌裝：按停泵、關閉灌裝閥",
+              "grade": "correct",
+              "feedback": "先停止源頭，溢流才不會繼續擴大。"
+            },
+            {
+              "text": "先把這車灌完再說",
+              "grade": "wrong",
+              "feedback": "繼續灌裝只會讓溢流越來越多。"
+            },
+            {
+              "text": "拿水桶去接溢出的液體",
+              "grade": "danger",
+              "feedback": "沒停止灌裝就靠近溢流處，還會直接接觸化學品。"
+            }
+          ]
+        },
+        {
+          "type": "multi",
+          "prompt": "這是{chemical}（{hazard}）。處理前要穿戴哪些防護？（複選）",
+          "hint": "想想看它會不會揮發出有毒蒸氣。",
+          "options": [
+            {
+              "text": "化學防護手套",
+              "grade": "correct",
+              "feedback": "",
+              "req": true
+            },
+            {
+              "text": "護目鏡或面罩",
+              "grade": "correct",
+              "feedback": "",
+              "req": true
+            },
+            {
+              "text": "防護衣",
+              "grade": "correct",
+              "feedback": "",
+              "req": true
+            },
+            {
+              "text": "呼吸防護具",
+              "grade": "correct",
+              "feedback": "",
+              "reqIf": "resp"
+            },
+            {
+              "text": "棉紗手套",
+              "grade": "wrong",
+              "feedback": "棉紗手套會吸附化學品，反而讓皮膚長時間接觸。"
+            }
+          ],
+          "feedback": {
+            "correct": "防護穿戴完整！"
+          }
+        },
+        {
+          "type": "minigame",
+          "game": "spill",
+          "prompt": "用溢漏處理箱圍堵漏液：先蓋住雨水溝，再沿外圍放吸液棉條。",
+          "hint": "先拖溝蓋，再畫一個封閉的圈。",
+          "feedback": {
+            "correct": "先護住水溝、一次圍住，完美！",
+            "ok": "圍住了，但吸液棉用得比較多。從外圍一次畫好會更省。",
+            "wrong": "圍堵失敗：漏液流進水溝、用了水管，或時間到了。"
+          }
+        },
+        {
+          "type": "single",
+          "flag": "splash",
+          "prompt": "一名作業員的手臂被氫氧化鈉濺到了！你要？",
+          "hint": "腐蝕性化學品要沖多久？",
+          "options": [
+            {
+              "text": "立刻帶他到緊急沖淋器，持續沖水至少 15 分鐘，同時脫除受污染的衣物並通報",
+              "grade": "correct",
+              "feedback": "對！持續大量沖水，越快越好。"
+            },
+            {
+              "text": "沖一下水就好，不要耽誤工作",
+              "grade": "wrong",
+              "feedback": "腐蝕性化學品要持續沖水至少 15 分鐘，沖一下不夠。"
+            },
+            {
+              "text": "用毛巾擦乾淨就好",
+              "grade": "wrong",
+              "feedback": "擦拭無法去除滲入的化學品，還可能擴大接觸面積。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "漏液圍住了。用過的吸液棉怎麼處理？",
+          "hint": "沾了化學品的東西屬於什麼？",
+          "options": [
+            {
+              "text": "通報，並把用過的吸液棉放進有標示的廢棄物桶",
+              "grade": "correct",
+              "feedback": "對！分類並標示，避免二次危害。"
+            },
+            {
+              "text": "丟進一般垃圾桶",
+              "grade": "wrong",
+              "feedback": "沾了化學品的吸液棉是有害廢棄物，要分類並標示。"
+            },
+            {
+              "text": "放在旁邊晾乾再丟",
+              "grade": "wrong",
+              "feedback": "揮發的蒸氣可能有毒或易燃。"
+            }
+          ]
+        }
+      ],
+      "accident": "{chemical}大量擴散流入雨水溝，廠外環境受到污染，全廠停工 4 天並接受調查",
+      "why": "真實工廠中，化學品流入雨水溝造成的環境污染，往往比洩漏本身影響更大。",
+      "cards": [
+        "sds",
+        "ghs",
+        "spillkit",
+        "shower"
+      ],
+      "key": 4
+    },
+    {
+      "id": "ppe",
+      "title": "作業員未正確穿戴 PPE",
+      "concept": "不同區域需要不同防護",
+      "silent": true,
+      "variants": [
+        {
+          "id": "goggles",
+          "desc": "有作業員沒戴護目鏡",
+          "zones": [
+            "reactor",
+            "warehouse"
+          ],
+          "defect": "goggles"
+        },
+        {
+          "id": "strap",
+          "desc": "有作業員安全帽沒扣下巴帶",
+          "zones": [
+            "warehouse",
+            "maint",
+            "reactor"
+          ],
+          "defect": "strap"
+        },
+        {
+          "id": "earplug",
+          "desc": "有作業員在泵浦房沒戴耳塞",
+          "zones": [
+            "pump"
+          ],
+          "defect": "earplugs"
+        },
+        {
+          "id": "cotton",
+          "desc": "有作業員處理化學品戴棉紗手套",
+          "zones": [
+            "unload"
+          ],
+          "defect": "cotton"
+        }
+      ],
+      "steps": [
+        {
+          "type": "minigame",
+          "game": "spot",
+          "prompt": "仔細看這幾位作業員的防護具，點出缺少或錯誤的地方。",
+          "hint": "對照上方「本區要求」的圖示。",
+          "feedback": {
+            "correct": "火眼金睛！全部找到。",
+            "ok": "都找到了，但有點錯幾次。",
+            "wrong": "還有問題沒找到。PPE 是最後一道防線，要仔細看。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "你發現了問題。要怎麼跟他說？",
+          "hint": "想想看怎麼說對方比較能接受。",
+          "options": [
+            {
+              "text": "友善提醒，請他先暫停作業去補戴",
+              "grade": "correct",
+              "feedback": "友善又堅定，對方比較能接受。"
+            },
+            {
+              "text": "當作沒看到，不關我的事",
+              "grade": "wrong",
+              "feedback": "每個人都有責任提醒，沒說出口就可能發生意外。"
+            },
+            {
+              "text": "大聲斥責他",
+              "grade": "wrong",
+              "feedback": "斥責會讓人防衛，下次可能躲著你。"
+            },
+            {
+              "text": "拍照傳到群組讓大家看",
+              "grade": "wrong",
+              "feedback": "公開羞辱無法解決問題，還傷害信任。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "他說：「只是一下下而已，不用那麼麻煩啦。」你要？",
+          "hint": "意外通常發生在什麼時候？",
+          "options": [
+            {
+              "text": "說明可能的傷害，陪他去拿防護具",
+              "grade": "correct",
+              "feedback": "說明原因並陪同，讓安全變成習慣。"
+            },
+            {
+              "text": "「好吧，那你小心點。」",
+              "grade": "wrong",
+              "feedback": "意外就發生在「一下下」，不能妥協。"
+            },
+            {
+              "text": "直接向主管檢舉他",
+              "grade": "ok",
+              "feedback": "可以回報，但先當面說明、陪他補戴，效果更好。"
+            }
+          ]
+        }
+      ],
+      "accident": "作業員在未正確穿戴防護具的情況下受傷送醫，作業區停工 1 天並接受調查",
+      "why": "真實工廠中，「只是一下下」是 PPE 相關職災最常聽到的一句話。",
+      "cards": [
+        "ppe_last",
+        "refuge"
+      ],
+      "key": 5
+    },
+    {
+      "id": "injury",
+      "title": "人員受傷",
+      "concept": "先停止危害，再救人；不亂移動傷者",
+      "aid": true,
+      "variants": [
+        {
+          "id": "conveyor",
+          "desc": "包裝機輸送帶捲夾到作業員的手指",
+          "loc": "warehouse",
+          "pose": "sit",
+          "aidType": "bleed",
+          "cards": [
+            "estop",
+            "pressure"
+          ]
+        },
+        {
+          "id": "slip",
+          "desc": "作業員在地面油漬上滑倒，扭傷腳踝",
+          "loc": "pump",
+          "pose": "sit",
+          "aidType": "sprain",
+          "cards": [
+            "nearmiss"
+          ]
+        },
+        {
+          "id": "ladder",
+          "desc": "作業員從合梯跌落（約 2 公尺）",
+          "loc": "maint",
+          "pose": "lie",
+          "aidType": "spine",
+          "cards": [
+            "nomove"
+          ]
+        },
+        {
+          "id": "burn",
+          "desc": "作業員碰到蒸汽管，手臂燙傷",
+          "loc": "reactor",
+          "pose": "sit",
+          "aidType": "burn",
+          "cards": [
+            "burn"
+          ]
+        },
+        {
+          "id": "forklift",
+          "desc": "堆高機倒車擦撞到作業員",
+          "loc": "forkLane",
+          "pose": "sit",
+          "aidType": "spine",
+          "cards": [
+            "estop",
+            "nomove",
+            "forklift"
+          ]
+        },
+        {
+          "id": "shock",
+          "desc": "一名作業員倒在配電室前沒有反應（疑似感電）",
+          "loc": "elec",
+          "pose": "lie",
+          "aidType": "cpr",
+          "minRank": 1,
+          "cards": [
+            "cpr",
+            "aed"
+          ]
+        },
+        {
+          "id": "gaspoison",
+          "desc": "一名作業員倒在防液堤內沒有反應（疑似氣體中毒）",
+          "loc": "tankSpill",
+          "pose": "lie",
+          "aidType": "cpr",
+          "minRank": 1,
+          "cards": [
+            "cpr",
+            "aed"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "type": "minigame",
+          "game": "estop",
+          "only": [
+            "conveyor",
+            "forklift"
+          ],
+          "prompt": "先讓危害停止！在控制面板上找到並按下急停按鈕。",
+          "hint": "紅色、蕈狀、通常有黃色底座。",
+          "feedback": {
+            "correct": "機器停下來了！先停止危害，再救人。",
+            "ok": "按到了，但慢了一點。平常就要記住急停在哪。",
+            "wrong": "沒有及時按下急停，危害還在持續。"
+          }
+        },
+        {
+          "type": "single",
+          "only": [
+            "slip"
+          ],
+          "prompt": "作業員在地面油漬上滑倒了。你要怎麼靠近？",
+          "hint": "先確認你自己不會變成第二個傷者。",
+          "options": [
+            {
+              "text": "設警戒、注意地上油漬範圍，確認安全才靠近",
+              "grade": "correct",
+              "feedback": "先確認現場安全，才不會跟著滑倒。"
+            },
+            {
+              "text": "直接衝過去扶他起來",
+              "grade": "wrong",
+              "feedback": "你也可能在油漬上滑倒，而且扭傷時不該急著扶起走動。"
+            },
+            {
+              "text": "先去拿拖把把油漬清乾淨",
+              "grade": "wrong",
+              "feedback": "先確認傷者狀況並通報，清理可以稍後再做。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "ladder"
+          ],
+          "prompt": "作業員從合梯跌落。靠近前要？",
+          "hint": "上方可能還有危險。",
+          "options": [
+            {
+              "text": "確認周圍沒有掉落物、合梯不會再倒，才靠近",
+              "grade": "correct",
+              "feedback": "確認現場安全才靠近，避免二次傷害。"
+            },
+            {
+              "text": "沒看周圍，立刻衝過去",
+              "grade": "wrong",
+              "feedback": "上方可能還有工具掉落，合梯也可能再倒下。"
+            },
+            {
+              "text": "把合梯扶正、繼續把工作做完",
+              "grade": "danger",
+              "feedback": "傷者優先！而且應保留現場供調查。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "burn"
+          ],
+          "prompt": "作業員碰到蒸汽管燙傷了。先做什麼？",
+          "hint": "讓熱源不再傷人。",
+          "options": [
+            {
+              "text": "請控制室隔離蒸汽、設警戒，帶傷者離開熱源",
+              "grade": "correct",
+              "feedback": "先停止危害，再處理傷口。"
+            },
+            {
+              "text": "直接徒手去關蒸汽閥",
+              "grade": "wrong",
+              "feedback": "徒手碰觸高溫閥門，你也會燙傷。"
+            },
+            {
+              "text": "先拍照留下證據",
+              "grade": "wrong",
+              "feedback": "救人優先，拍照會延誤處置。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "shock"
+          ],
+          "prompt": "作業員倒地沒反應，旁邊有一條破損的電線。你要？",
+          "hint": "確認現場安全才靠近。",
+          "options": [
+            {
+              "text": "先切斷電源、確認現場安全才靠近",
+              "grade": "correct",
+              "feedback": "對！先排除危害，救援者才不會也感電。"
+            },
+            {
+              "text": "直接伸手把他拉開",
+              "grade": "danger",
+              "feedback": "他可能還帶電，你也會一起感電！"
+            },
+            {
+              "text": "用濕毛巾包著手把他拉開",
+              "grade": "danger",
+              "feedback": "濕毛巾會導電，非常危險！"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "gaspoison"
+          ],
+          "prompt": "作業員倒在防液堤內，氣體偵測器顯示異常。你要？",
+          "hint": "救援者需要什麼裝備？",
+          "options": [
+            {
+              "text": "不可自行進入，通報並等待配備空氣呼吸器的救援人員",
+              "grade": "correct",
+              "feedback": "救援人員必須配備空氣呼吸器等呼吸防護具（缺氧症預防規則第28條）。"
+            },
+            {
+              "text": "衝進去把人拉出來",
+              "grade": "danger",
+              "feedback": "貿然進入，你可能變成第二個倒下的人。"
+            },
+            {
+              "text": "戴上一般口罩進去救人",
+              "grade": "danger",
+              "feedback": "一般口罩擋不住有毒氣體或缺氧環境。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "現場安全了。接下來要？",
+          "hint": "說清楚：地點、人數、傷勢。",
+          "options": [
+            {
+              "text": "通報控制室與廠內醫護，說清楚地點、人數、傷勢；必要時撥 119",
+              "grade": "correct",
+              "feedback": "清楚的通報能讓救援更快到位。"
+            },
+            {
+              "text": "先拍照記錄",
+              "grade": "wrong",
+              "feedback": "救人優先，拍照會延誤急救。"
+            },
+            {
+              "text": "叫傷者自己走去醫務室",
+              "grade": "wrong",
+              "feedback": "疑似骨折或墜落的傷者自己走動，可能加重傷勢。"
+            }
+          ]
+        },
+        {
+          "type": "minigame",
+          "game": "firstaid",
+          "not": [
+            "shock",
+            "gaspoison"
+          ],
+          "prompt": "依傷勢做初步處置：把處置卡片排出正確順序，錯誤的卡片丟進垃圾桶。",
+          "hint": "錯誤卡片：看起來像偏方的通常不對。",
+          "feedback": {
+            "correct": "處置順序正確！",
+            "ok": "大致正確，記得看結算說明。",
+            "wrong": "處置順序或卡片有誤，看看正確做法。"
+          }
+        },
+        {
+          "type": "minigame",
+          "game": "cpr",
+          "only": [
+            "shock",
+            "gaspoison"
+          ],
+          "prompt": "危害已排除，傷者被移到安全處。開始「叫叫壓電」！",
+          "hint": "叫、叫、壓、電。壓胸每分鐘 100–120 下。",
+          "feedback": {
+            "correct": "叫叫壓電完成，節奏也很穩！",
+            "ok": "步驟正確，但節奏不夠穩。",
+            "wrong": "步驟有誤：記得要明確指名呼救、叫人拿 AED，並壓在正確位置。",
+            "danger": "未排除危害就碰觸傷者，非常危險。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "傷者已由專業人員接手。事後你要？",
+          "hint": "找出原因，才能避免再發生。",
+          "options": [
+            {
+              "text": "保留現場、協助事故調查，並提出改善（例如清除油漬、加裝護罩）",
+              "grade": "correct",
+              "feedback": "對！保留現場才能找出真正原因（職業安全衛生法第37條）。"
+            },
+            {
+              "text": "趕快清理現場恢復生產，當作沒發生",
+              "grade": "wrong",
+              "feedback": "未經許可移動或破壞現場，就找不出真正原因。"
+            },
+            {
+              "text": "只跟同事口頭提醒一下就好",
+              "grade": "ok",
+              "feedback": "提醒同事很好，但還需要正式調查與改善。"
+            }
+          ]
+        }
+      ],
+      "accident": "處置失當讓傷者傷勢加重送醫，作業區停工 2 天並接受勞動檢查",
+      "why": "真實工廠中，「先停止危害再救人」能避免救援者變成第二位傷者。",
+      "cards": [
+        "afteracc"
+      ],
+      "key": 6
+    },
+    {
+      "id": "fire",
+      "title": "火災、冒煙、悶燒",
+      "concept": "先警報；選對滅火器，瞄準火源底部",
+      "variants": [
+        {
+          "id": "panel",
+          "desc": "配電盤短路冒煙，冒出小火苗",
+          "loc": "elec",
+          "cls": "C",
+          "cards": [
+            "arc"
+          ]
+        },
+        {
+          "id": "door",
+          "desc": "配電室門縫冒出濃煙",
+          "loc": "elec",
+          "cls": "C",
+          "minRank": 1,
+          "cards": [
+            "hydrant",
+            "selffire"
+          ]
+        },
+        {
+          "id": "sparks",
+          "desc": "動火作業的火星引燃了旁邊的紙箱",
+          "loc": "warehouse",
+          "cls": "A",
+          "cards": [
+            "hotwork"
+          ],
+          "caseKey": "weld"
+        },
+        {
+          "id": "smolder",
+          "desc": "殘膠廢料堆蓄熱悶燒，開始冒煙",
+          "loc": "warehouse",
+          "cls": "A",
+          "cards": [
+            "selfheat"
+          ]
+        },
+        {
+          "id": "static",
+          "desc": "倒溶劑時靜電起火，桶口冒出火焰",
+          "loc": "drums",
+          "cls": "B",
+          "minRank": 1,
+          "cards": [
+            "static"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "type": "single",
+          "prompt": "{desc}！你第一步要做什麼？",
+          "hint": "讓所有人知道。",
+          "options": [
+            {
+              "text": "大聲呼喊「失火了」、按下火警發信機、通報控制室並撥 119",
+              "grade": "correct",
+              "feedback": "先警報！讓所有人知道，支援才會來。"
+            },
+            {
+              "text": "怕驚動大家，自己默默處理",
+              "grade": "wrong",
+              "feedback": "延誤通報，火勢擴大時沒人支援。"
+            },
+            {
+              "text": "先拍影片記錄",
+              "grade": "wrong",
+              "feedback": "先警報與應變，影片沒辦法滅火。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "not": [
+            "door"
+          ],
+          "prompt": "你要判斷能不能滅火：",
+          "hint": "初期火災＋確保退路。",
+          "options": [
+            {
+              "text": "只有初期火災、而且已確保退路時才嘗試；火勢太大就撤離並關上起火房間的門",
+              "grade": "correct",
+              "feedback": "對！先確保自己能安全撤離。"
+            },
+            {
+              "text": "濃煙瀰漫也要衝進去滅火",
+              "grade": "danger",
+              "feedback": "濃煙會讓你失去方向並嗆傷，生命比設備重要。"
+            },
+            {
+              "text": "沒確認退路，直接開始滅火",
+              "grade": "wrong",
+              "feedback": "一旦火勢失控，你可能被困住。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "door"
+          ],
+          "prompt": "配電室門縫冒出濃煙，你要？",
+          "hint": "門是阻擋火煙的屏障。",
+          "options": [
+            {
+              "text": "不開門，撤離並通報，讓門保持關閉阻止火煙擴散",
+              "grade": "correct",
+              "feedback": "對！關著的門能阻擋火煙擴散。"
+            },
+            {
+              "text": "打開門看看裡面狀況",
+              "grade": "danger",
+              "feedback": "開門會讓空氣灌入，火勢與濃煙可能瞬間擴大。"
+            },
+            {
+              "text": "拿滅火器開門衝進去",
+              "grade": "danger",
+              "feedback": "濃煙代表火勢已不是初期，不可進入。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "only": [
+            "door"
+          ],
+          "prompt": "你已撤到安全處。接下來？",
+          "hint": "確認大家都出來了。",
+          "options": [
+            {
+              "text": "到集合點清點人數，向消防人員說明起火位置",
+              "grade": "correct",
+              "feedback": "清點人數、提供資訊，協助專業救援。"
+            },
+            {
+              "text": "回去拿個人物品",
+              "grade": "wrong",
+              "feedback": "火場中物品不重要，不可再進入。"
+            },
+            {
+              "text": "在門口用手機直播",
+              "grade": "wrong",
+              "feedback": "阻礙救援，也讓自己暴露在危險中。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "not": [
+            "door"
+          ],
+          "prompt": "選滅火器前，先判斷火災類別：這是？",
+          "hint": "燃燒的是什麼東西？",
+          "gradeKey": "cls",
+          "options": [
+            {
+              "text": "A 類 普通火災（木材、紙、纖維、塑膠）",
+              "grade": "wrong",
+              "feedback": "",
+              "gradeBy": {
+                "A": "correct"
+              }
+            },
+            {
+              "text": "B 類 油類火災（溶劑、油脂、可燃氣體）",
+              "grade": "wrong",
+              "feedback": "",
+              "gradeBy": {
+                "B": "correct"
+              }
+            },
+            {
+              "text": "C 類 電氣火災（通電中的設備）",
+              "grade": "wrong",
+              "feedback": "",
+              "gradeBy": {
+                "C": "correct"
+              }
+            },
+            {
+              "text": "D 類 金屬火災（鎂、鉀、鋰）",
+              "grade": "wrong",
+              "feedback": ""
+            }
+          ],
+          "feedback": {
+            "correct": "判斷正確！先知道類別，才能選對滅火器。",
+            "wrong": "類別判斷錯了。看看燃燒的是什麼：紙箱是 A、溶劑是 B、通電設備是 C。"
+          }
+        },
+        {
+          "type": "single",
+          "not": [
+            "door"
+          ],
+          "prompt": "牆上掛著這些滅火設備，要用哪一個？",
+          "hint": "{cls} 類火災適用什麼？",
+          "options": [
+            {
+              "text": "ABC 乾粉滅火器",
+              "grade": "correct",
+              "feedback": "ABC 乾粉滅火器 A、B、C 類都適用。"
+            },
+            {
+              "text": "二氧化碳滅火器",
+              "grade": "correct",
+              "feedback": "二氧化碳適用 B、C 類火災。",
+              "gradeBy": {
+                "A": "wrong"
+              },
+              "fbBy": {
+                "A": "二氧化碳滅火器不適合 A 類火災，密閉空間使用還有缺氧風險。"
+              }
+            },
+            {
+              "text": "泡沫滅火器",
+              "grade": "correct",
+              "feedback": "泡沫適用 A、B 類火災。",
+              "gradeBy": {
+                "C": "danger"
+              },
+              "fbBy": {
+                "C": "泡沫含水，用在通電中的設備會感電！"
+              }
+            },
+            {
+              "text": "水桶",
+              "grade": "correct",
+              "feedback": "水適用 A 類普通火災。",
+              "gradeBy": {
+                "B": "danger",
+                "C": "danger"
+              },
+              "fbBy": {
+                "B": "水會讓油類火災噴濺擴大！",
+                "C": "對通電中的設備潑水會感電！"
+              }
+            },
+            {
+              "text": "D 類金屬火災專用滅火劑",
+              "grade": "wrong",
+              "feedback": "這是金屬火災專用的，用在這裡效果不好。",
+              "minRank": 2
+            }
+          ],
+          "noteBy": {
+            "C": "C 類火災最好先斷電再滅火。"
+          }
+        },
+        {
+          "type": "minigame",
+          "game": "extinguish",
+          "not": [
+            "door"
+          ],
+          "prompt": "拉瞄壓掃！先站到正確位置，再開始滅火。",
+          "hint": "上風處、距離 1–2 公尺；瞄準火源底部左右掃。",
+          "feedback": {
+            "correct": "火撲滅了！位置與步驟都正確。",
+            "ok": "火撲滅了，但站的位置不理想（下風處或太遠）。",
+            "wrong": "藥劑用完火還沒熄——這時應該撤離並關門。"
+          }
+        },
+        {
+          "type": "single",
+          "not": [
+            "door"
+          ],
+          "prompt": "火熄滅了！接下來？",
+          "hint": "火會不會再燒起來？",
+          "options": [
+            {
+              "text": "整瓶噴完避免復燃，冷卻餘燼並持續監看；到集合點清點人數",
+              "grade": "correct",
+              "feedback": "對！熄滅後還要防止復燃。"
+            },
+            {
+              "text": "火一熄就全員離開",
+              "grade": "wrong",
+              "feedback": "餘燼可能復燃，要持續監看。"
+            },
+            {
+              "text": "馬上恢復作業",
+              "grade": "wrong",
+              "feedback": "要先確認不會復燃並調查起火原因。"
+            }
+          ]
+        }
+      ],
+      "accident": "火勢擴大延燒，消防隊到場搶救，全廠停工 7 天",
+      "why": "真實工廠中，初期火災的前幾分鐘決定一切：先警報、選對滅火器、守住退路。",
+      "cards": [
+        "fireclass",
+        "pass",
+        "tetra"
+      ],
+      "caseKey": "weld",
+      "key": 7
+    },
+    {
+      "id": "aging",
+      "title": "設備老化異常",
+      "concept": "小徵兆早發現，交給合格人員處理",
+      "variants": [
+        {
+          "id": "smell",
+          "desc": "電盤散發焦味並冒出細煙",
+          "loc": "elec",
+          "main": "terminal"
+        },
+        {
+          "id": "vfd",
+          "desc": "變頻器過熱跳脫，產線停了",
+          "loc": "elec",
+          "main": "vfd",
+          "cards": [
+            "vfd"
+          ]
+        },
+        {
+          "id": "motor",
+          "desc": "泵浦馬達軸承溫度異常升高",
+          "loc": "pump",
+          "main": "motor"
+        },
+        {
+          "id": "leak",
+          "desc": "屋頂漏水，水滴進電盤",
+          "loc": "elec",
+          "main": "leak"
+        },
+        {
+          "id": "cable",
+          "desc": "電纜外皮龜裂、局部發熱",
+          "loc": "elec",
+          "main": "cable",
+          "minRank": 1
+        }
+      ],
+      "steps": [
+        {
+          "type": "minigame",
+          "game": "thermal",
+          "prompt": "用熱像儀掃過這排設備，標出 3 個異常熱點或漏水點。",
+          "hint": "蒸汽管本來就熱，不算異常。",
+          "feedback": {
+            "correct": "全部找到，也沒被蒸汽管騙到！",
+            "ok": "找到了，但點到干擾點。和平常比較才知道是不是異常。",
+            "wrong": "時間內沒找齊異常點。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "找到異常了。現在你要？",
+          "hint": "不碰觸、圍起來。",
+          "options": [
+            {
+              "text": "不打開電盤門、不碰觸，用三角錐與警示帶圍出範圍",
+              "grade": "correct",
+              "feedback": "保持距離並警示他人。"
+            },
+            {
+              "text": "打開電盤門查看裡面",
+              "grade": "danger",
+              "feedback": "可能引發電弧，造成嚴重灼傷。"
+            },
+            {
+              "text": "用手擦乾電盤上的水",
+              "grade": "danger",
+              "feedback": "可能感電！"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "範圍圍好了。接著？",
+          "hint": "電氣問題交給誰？",
+          "options": [
+            {
+              "text": "通報控制室與電氣人員，由合格人員從上游斷電",
+              "grade": "correct",
+              "feedback": "交給合格人員，從上游安全斷電。"
+            },
+            {
+              "text": "自己拿工具修理",
+              "grade": "wrong",
+              "feedback": "電氣作業需要合格人員，自己修可能感電。"
+            },
+            {
+              "text": "斷路器跳脫了，再推上去試試看",
+              "grade": "wrong",
+              "feedback": "跳脫代表有問題，反覆送電可能引發火災。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "電氣人員處理完了。還要做什麼？",
+          "hint": "怎樣才不會再發生？",
+          "options": [
+            {
+              "text": "開維修單，建議列入預防保養（更換老舊電纜、修補屋頂）",
+              "grade": "correct",
+              "feedback": "找出根本原因並預防，才是治本。"
+            },
+            {
+              "text": "只先擦乾清潔就好",
+              "grade": "ok",
+              "feedback": "先清潔可以，但要找出根本原因，否則問題會再發生。"
+            },
+            {
+              "text": "恢復運轉就好，不用記錄",
+              "grade": "wrong",
+              "feedback": "沒有紀錄，下次同樣的問題還會出現。"
+            }
+          ]
+        }
+      ],
+      "accident": "老化電盤引發電弧與悶燒，全廠停電停工 3 天",
+      "why": "真實工廠中，許多電氣火災都源自早有徵兆、卻沒被處理的老化設備。",
+      "cards": [
+        "arc",
+        "breaker",
+        "pm",
+        "thermal"
+      ],
+      "caseKey": "loto",
+      "key": 8
+    },
+    {
+      "id": "contractor",
+      "title": "承攬商作業異常",
+      "concept": "許可單上寫的，現場都要做到",
+      "variants": [
+        {
+          "id": "hotwork",
+          "desc": "承攬商在焊接，旁邊堆著紙箱",
+          "loc": "maint",
+          "bad": "combustibles",
+          "fix": "停止動火，清除周圍可燃物後再作業",
+          "cards": [
+            "hotwork"
+          ],
+          "caseKey": "weld"
+        },
+        {
+          "id": "harness",
+          "desc": "承攬商在 2 公尺以上的施工架上作業，沒有掛安全帶",
+          "loc": "maint",
+          "bad": "harness",
+          "fix": "請他確實使用安全帶，並掛在牢固點",
+          "cards": [
+            "harness"
+          ]
+        },
+        {
+          "id": "lifting",
+          "desc": "吊車吊著鋼材，有人從吊舉物下方走過",
+          "loc": "maint",
+          "bad": "liftzone",
+          "fix": "設置管制，防止人員進入吊舉物下方",
+          "cards": [
+            "lifting"
+          ],
+          "caseKey": "sling"
+        },
+        {
+          "id": "forklift",
+          "desc": "堆高機倒車時沒有引導人員，旁邊有人經過",
+          "loc": "warehouse",
+          "bad": "guide",
+          "fix": "安排堆高機管制引導人員",
+          "cards": [
+            "forklift"
+          ],
+          "minRank": 1
+        },
+        {
+          "id": "jam",
+          "desc": "包裝機卡料，承攬商沒停機就伸手排除",
+          "loc": "warehouse",
+          "bad": "lockout",
+          "fix": "先停機上鎖，再排除卡料",
+          "cards": [
+            "loto"
+          ]
+        },
+        {
+          "id": "sling",
+          "desc": "吊掛用鋼索有斷股，還在繼續使用",
+          "loc": "maint",
+          "bad": "sling",
+          "fix": "汰換損傷的吊具，損傷品隔離不可再用",
+          "cards": [
+            "lifting"
+          ],
+          "caseKey": "sling",
+          "minRank": 1
+        },
+        {
+          "id": "trigger",
+          "desc": "水刀槍的安全扳機被膠帶纏住而失效",
+          "loc": "maint",
+          "bad": "safety",
+          "fix": "拆除膠帶、恢復安全裝置後才能使用",
+          "cards": [
+            "autocheck"
+          ],
+          "caseKey": "trigger",
+          "minRank": 1
+        },
+        {
+          "id": "wiring",
+          "desc": "承攬商停電配線後，開關沒有上鎖掛牌",
+          "loc": "elec",
+          "bad": "lockout",
+          "fix": "斷電後立即上鎖掛牌並簽名",
+          "cards": [
+            "loto"
+          ],
+          "caseKey": "loto"
+        }
+      ],
+      "steps": [
+        {
+          "type": "single",
+          "prompt": "{desc}。你要？",
+          "hint": "友善但堅定。",
+          "options": [
+            {
+              "text": "友善但堅定地請大家先暫停作業",
+              "grade": "correct",
+              "feedback": "先暫停，才有時間把問題處理好。"
+            },
+            {
+              "text": "「不是我們公司的人，不關我的事」",
+              "grade": "wrong",
+              "feedback": "承攬商在廠內作業，公司也有管理責任（職業安全衛生法第26、27條）。"
+            },
+            {
+              "text": "大聲吼叫，要他們立刻離開",
+              "grade": "wrong",
+              "feedback": "情緒化只會讓溝通更困難。"
+            }
+          ]
+        },
+        {
+          "type": "minigame",
+          "game": "permit",
+          "prompt": "對照工作許可單與現場，找出「單子上勾了、現場卻沒做到」的項目。",
+          "hint": "一項一項對照右邊的現場觀察。",
+          "feedback": {
+            "correct": "全部找到！許可單不是打勾就好。",
+            "ok": "找到了，但有點錯幾次。",
+            "wrong": "還有不符的項目沒找到。"
+          }
+        },
+        {
+          "type": "single",
+          "prompt": "缺失找到了，要怎麼處理？",
+          "hint": "針對缺失改善。",
+          "options": [
+            {
+              "text": "{fix}",
+              "grade": "correct",
+              "feedback": "針對缺失確實改善。"
+            },
+            {
+              "text": "請他們動作快一點做完就好",
+              "grade": "wrong",
+              "feedback": "趕工只會讓風險更高。"
+            },
+            {
+              "text": "拍照存證後讓他們繼續",
+              "grade": "wrong",
+              "feedback": "拍照不等於改善，危害還在。"
+            }
+          ]
+        },
+        {
+          "type": "single",
+          "prompt": "承攬商說：「改好了，可以開工了吧？」",
+          "hint": "誰要確認？",
+          "options": [
+            {
+              "text": "經承攬商負責人與我方到現場確認改善完成，才恢復作業",
+              "grade": "correct",
+              "feedback": "雙方確認後才恢復，才是真正的改善。"
+            },
+            {
+              "text": "對方口頭說好就讓他開工",
+              "grade": "wrong",
+              "feedback": "沒有到現場確認，就不知道是否真的改善。"
+            },
+            {
+              "text": "叫他們自己看著辦",
+              "grade": "wrong",
+              "feedback": "共同作業時，我方也有巡視與確認的責任。"
+            }
+          ]
+        }
+      ],
+      "accident": "承攬作業發生事故，作業區停工 3 天並接受勞動檢查",
+      "why": "真實工廠中，承攬作業是事故高風險時段，許可單與現場不符是常見原因。",
+      "cards": [
+        "contractor",
+        "permit"
+      ],
+      "key": 9
+    }
+  ],
+  "PERMIT_ITEMS": {
+    "combustibles": {
+      "text": "周圍可燃物已清除",
+      "ok": "焊接點周圍已淨空",
+      "bad": "焊接點旁堆著紙箱",
+      "icon": "flame"
+    },
+    "harness": {
+      "text": "高處作業安全帶已使用",
+      "ok": "作業員安全帶掛在施工架上",
+      "bad": "施工架上的作業員沒掛安全帶",
+      "icon": "shield"
+    },
+    "liftzone": {
+      "text": "吊掛範圍已管制人員進入",
+      "ok": "吊掛範圍拉起警戒線",
+      "bad": "有人從吊舉物下方走過",
+      "icon": "crane"
+    },
+    "guide": {
+      "text": "堆高機引導人員在場",
+      "ok": "引導人員拿著指揮棒在旁",
+      "bad": "倒車時沒有引導人員",
+      "icon": "forklift"
+    },
+    "lockout": {
+      "text": "機械已停機上鎖",
+      "ok": "開關上掛著鎖頭與標示牌",
+      "bad": "開關沒有上鎖，機器還能啟動",
+      "icon": "lock"
+    },
+    "sling": {
+      "text": "吊具已檢點合格",
+      "ok": "鋼索外觀完好",
+      "bad": "鋼索有斷股",
+      "icon": "crane"
+    },
+    "safety": {
+      "text": "安全裝置功能正常",
+      "ok": "安全扳機可正常回彈",
+      "bad": "安全扳機被膠帶纏住",
+      "icon": "stop"
+    },
+    "ext": {
+      "text": "作業點旁已放置滅火器",
+      "ok": "作業點旁放著滅火器",
+      "bad": "附近找不到滅火器",
+      "icon": "ext"
+    },
+    "gas": {
+      "text": "作業前已測定可燃氣體",
+      "ok": "氣體偵測紀錄 0 %LEL",
+      "bad": "沒有測定紀錄",
+      "icon": "gauge"
+    },
+    "ppe": {
+      "text": "作業人員防護具齊全",
+      "ok": "安全帽、護目鏡、手套都有戴",
+      "bad": "有人沒戴護目鏡",
+      "icon": "helmet"
+    }
+  },
+  "FIRSTAID": {
+    "bleed": {
+      "title": "捲夾或割傷",
+      "order": [
+        "用手或敷料直接用力加壓傷口",
+        "持續加壓不放，直到血止住或救護人員接手",
+        "四肢大出血、加壓止不住時使用止血帶",
+        "送醫"
+      ],
+      "wrong": [
+        "只把患部抬高，不加壓",
+        "中途放開看看傷口還有沒有流血"
+      ]
+    },
+    "sprain": {
+      "title": "滑倒扭傷",
+      "order": [
+        "停止活動，讓傷者坐好",
+        "冷敷：冰水混合物裝袋或用濕布包冰",
+        "送醫評估"
+      ],
+      "wrong": [
+        "把冰塊直接貼在皮膚上"
+      ]
+    },
+    "burn": {
+      "title": "燙傷（沖脫泡蓋送）",
+      "order": [
+        "沖：流動冷水沖約 15–30 分鐘",
+        "脫：在水中小心脫去衣物",
+        "泡：泡在冷水中",
+        "蓋：蓋上乾淨的布",
+        "送：送醫"
+      ],
+      "wrong": [
+        "塗牙膏或醬油",
+        "弄破水泡",
+        "直接用冰塊冰敷"
+      ]
+    },
+    "spine": {
+      "title": "墜落或撞擊（可能有頸、背傷害）",
+      "order": [
+        "讓傷者維持發現時的姿勢（除非現場不安全）",
+        "通報並安撫傷者",
+        "等待專業救護人員處理"
+      ],
+      "wrong": [
+        "扶他起來走走看"
+      ]
+    }
+  },
+  "INSPECT_POINTS": [
+    {
+      "id": "p1",
+      "x": -17,
+      "z": 24.6,
+      "task": "ext",
+      "name": "控制室旁滅火器"
+    },
+    {
+      "id": "p2",
+      "x": 14.8,
+      "z": -3.6,
+      "task": "forklift",
+      "name": "電動堆高機"
+    },
+    {
+      "id": "p3",
+      "x": 12,
+      "z": 14,
+      "task": "hydrant",
+      "name": "反應器區消防箱"
+    },
+    {
+      "id": "p4",
+      "x": 32.8,
+      "z": 22.4,
+      "task": "opening",
+      "name": "維修區地面開口"
+    },
+    {
+      "id": "p5",
+      "x": -15,
+      "z": -32,
+      "task": "eyewash",
+      "name": "卸料區緊急沖淋洗眼器"
+    },
+    {
+      "id": "p6",
+      "x": 12.4,
+      "z": -26.2,
+      "task": "ext",
+      "name": "倉庫北側滅火器"
+    }
+  ],
+  "INSPECT_FACTS": [
+    "人行道上的黃色斑馬線，是提醒堆高機與行人「這裡要互相禮讓」。",
+    "管線上的顏色和箭頭，告訴你裡面流的是什麼、往哪裡流。",
+    "綠色標示通常代表安全設備，例如緊急沖淋洗眼器與集合點。",
+    "巡檢不只是看，還要用耳朵聽、用鼻子聞異常的味道。",
+    "防液堤的排水閥平時要關閉，否則漏液會直接流出去。",
+    "壓力錶上的紅線，是設備可以承受的上限提醒。",
+    "堆高機倒車時會嗶嗶叫、閃燈，聽到就要主動避開。",
+    "每一張巡檢表都是法定紀錄，填錯會讓下一個人誤判。"
+  ],
+  "INSPECTIONS": {
+    "ext": {
+      "title": "滅火器檢點",
+      "icon": "ext",
+      "items": [
+        {
+          "q": "壓力指針",
+          "act": "看壓力指針",
+          "ok": "指針在綠色區域",
+          "bad": "指針落在紅色區域（壓力不足）",
+          "badP": 0.25,
+          "rem": [
+            "當場更換",
+            "先打叉，下次再說"
+          ]
+        },
+        {
+          "q": "安全插梢與封條",
+          "act": "檢查插梢",
+          "ok": "插梢與封條完整",
+          "bad": "安全插梢不見了",
+          "badP": 0.2,
+          "rem": [
+            "當場更換",
+            "先打叉，下次再說"
+          ]
+        },
+        {
+          "q": "有效期限",
+          "act": "看標籤日期",
+          "ok": "在有效期限內",
+          "bad": "已經過期了",
+          "badP": 0.55,
+          "rem": [
+            "當場更換",
+            "先打叉，下次再說"
+          ]
+        }
+      ]
+    },
+    "forklift": {
+      "title": "電動堆高機每日作業前檢點",
+      "icon": "forklift",
+      "items": [
+        {
+          "q": "制動器",
+          "act": "實際踩煞車測試",
+          "ok": "煞車作動正常",
+          "bad": "煞車踏板很軟、停不太住",
+          "badP": 0.25,
+          "rem": [
+            "停止使用、掛上「故障停用」牌並通報維修",
+            "小心開就好"
+          ]
+        },
+        {
+          "q": "控制裝置（升降、傾斜）",
+          "act": "操作升降與傾斜",
+          "ok": "升降、傾斜動作順暢",
+          "bad": "升降有異音、會卡住",
+          "badP": 0.15,
+          "rem": [
+            "停止使用、掛上「故障停用」牌並通報維修",
+            "小心開就好"
+          ]
+        },
+        {
+          "q": "儀表與燈號",
+          "act": "開啟電源看儀表與燈號",
+          "ok": "電量、燈號、警示燈都正常",
+          "bad": "倒車警示燈不亮",
+          "badP": 0.2,
+          "rem": [
+            "停止使用、掛上「故障停用」牌並通報維修",
+            "小心開就好"
+          ]
+        },
+        {
+          "q": "機油量（內燃機）",
+          "act": "找機油尺",
+          "ok": "這台是電動堆高機，沒有機油尺",
+          "na": true
+        }
+      ]
+    },
+    "hydrant": {
+      "title": "消防箱（室內消防栓）檢點",
+      "icon": "water",
+      "items": [
+        {
+          "q": "水帶",
+          "act": "打開箱門清點水帶",
+          "ok": "水帶齊全、沒有打結破損",
+          "bad": "水帶只剩一條",
+          "badP": 0.2,
+          "rem": [
+            "填寫改善措施：補齊並在期限內完成",
+            "沒關係，有一條就夠"
+          ],
+          "deadline": true
+        },
+        {
+          "q": "瞄子",
+          "act": "確認瞄子",
+          "ok": "瞄子在箱內",
+          "bad": "瞄子不見了",
+          "badP": 0.5,
+          "rem": [
+            "填寫改善措施：補齊並在期限內完成",
+            "沒關係，用水帶直接噴"
+          ],
+          "deadline": true
+        },
+        {
+          "q": "箱門與標示",
+          "act": "開關箱門看標示",
+          "ok": "箱門好開、標示清楚",
+          "bad": "箱門前堆了雜物",
+          "badP": 0.2,
+          "rem": [
+            "立即移除雜物，保持通道淨空",
+            "等用的時候再搬"
+          ]
+        }
+      ]
+    },
+    "opening": {
+      "title": "開口防護檢點",
+      "icon": "shield",
+      "law": "高度 2 公尺以上的開口，只掛警告標示不算有效防護，要設護欄或護蓋（職業安全衛生設施規則第224條）。",
+      "items": [
+        {
+          "q": "地面開口防護",
+          "act": "走到開口邊查看",
+          "ok": "",
+          "bad": "開口只掛了警告標示，沒有護欄或護蓋（深度超過 2 公尺）",
+          "badP": 1,
+          "rem": [
+            "加設護欄或護蓋",
+            "再多掛一張警告標示",
+            "用三角錐圍一下就好"
+          ]
+        }
+      ]
+    },
+    "eyewash": {
+      "title": "緊急沖淋洗眼器檢點",
+      "icon": "shower",
+      "items": [
+        {
+          "q": "沖淋器出水",
+          "act": "拉下拉桿試水",
+          "ok": "出水正常、水流乾淨",
+          "bad": "水量很小，還有鏽色",
+          "badP": 0.2,
+          "rem": [
+            "掛上暫停使用並通報維修，提醒同事最近的替代設備",
+            "先不用管"
+          ]
+        },
+        {
+          "q": "洗眼器出水",
+          "act": "按下推板試水",
+          "ok": "兩道水柱高度一致",
+          "bad": "只有一邊出水",
+          "badP": 0.2,
+          "rem": [
+            "掛上暫停使用並通報維修，提醒同事最近的替代設備",
+            "先不用管"
+          ]
+        },
+        {
+          "q": "周邊通道",
+          "act": "查看周邊通道",
+          "ok": "通道淨空、標示清楚",
+          "bad": "前面擺了棧板擋住",
+          "badP": 0.15,
+          "rem": [
+            "立即移除障礙物",
+            "等用的時候再搬"
+          ]
+        }
+      ]
+    }
+  },
+  "WEATHERS": [
+    [
+      "晴朗",
+      30
+    ],
+    [
+      "多雲",
+      27
+    ],
+    [
+      "陰天",
+      25
+    ],
+    [
+      "悶熱",
+      33
+    ],
+    [
+      "微涼",
+      22
+    ]
+  ],
+  "PPE_ITEMS": [
+    {
+      "id": "helmet",
+      "name": "安全帽",
+      "icon": "helmet",
+      "need": true
+    },
+    {
+      "id": "goggles",
+      "name": "護目鏡",
+      "icon": "goggles",
+      "need": true
+    },
+    {
+      "id": "gloves",
+      "name": "化學防護手套",
+      "icon": "glove",
+      "need": true
+    },
+    {
+      "id": "shoes",
+      "name": "安全鞋",
+      "icon": "boot",
+      "need": true
+    },
+    {
+      "id": "earplugs",
+      "name": "耳塞",
+      "icon": "earplug",
+      "need": false
+    },
+    {
+      "id": "cotton",
+      "name": "棉紗手套",
+      "icon": "cotton",
+      "need": false,
+      "why": "棉紗手套會吸附化學品，不能當化學防護手套。",
+      "slot": "gloves"
+    },
+    {
+      "id": "slipper",
+      "name": "拖鞋",
+      "icon": "slipper",
+      "need": false,
+      "why": "拖鞋無法保護腳趾，廠區要穿安全鞋。",
+      "slot": "shoes"
+    },
+    {
+      "id": "cap",
+      "name": "棒球帽",
+      "icon": "cap",
+      "need": false,
+      "why": "棒球帽擋不住掉落物，要戴安全帽。",
+      "slot": "helmet"
+    }
+  ]
+}

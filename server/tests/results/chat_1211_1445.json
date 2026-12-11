@@ -1,0 +1,357 @@
+[
+ {
+  "no": 2,
+  "q": "可燃氣體外洩的時候要往哪裡跑？",
+  "ctx": null,
+  "answer": "往上風或側風方向撤離，千萬別往下風走，氣體會跟著飄過來。（職業安全衛生設施規則 §177）這是一般做法，實際以你們廠的規定為準",
+  "found": true,
+  "sources": [
+   {
+    "title": "可燃氣體濃度上升",
+    "path": "事件/可燃氣體濃度上升.md",
+    "cite": "職業安全衛生設施規則 §177"
+   }
+  ],
+  "pages_read": [
+   "事件/可燃氣體濃度上升.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 473,
+    "completion": 20,
+    "total": 493,
+    "sec": 1.1
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 1980,
+    "completion": 108,
+    "total": 2088,
+    "sec": 0.7,
+    "ref_chars": 1416
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "q": "電氣火災可以用泡沫滅火器嗎？",
+  "ctx": null,
+  "answer": "電氣火災不能用泡沫滅火器，應先斷電並使用ABC乾粉或二氧化碳。泡沫含水，會讓通電設備感電，甚至加劇危險。這是一般做法，實際以你們廠的規定為準",
+  "found": true,
+  "sources": [
+   {
+    "title": "火災分類 ABCD",
+    "path": "知識卡/火災分類ABCD.md",
+    "cite": "C 類 火災最好先斷電，不可用水或泡沫"
+   },
+   {
+    "title": "火災、冒煙、悶燒",
+    "path": "事件/火災冒煙悶燒.md",
+    "cite": "泡沫滅火器（危險）：泡沫含水，用在通電中的設備會感電！"
+   }
+  ],
+  "pages_read": [
+   "知識卡/火災分類ABCD.md",
+   "事件/火災冒煙悶燒.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 560,
+    "completion": 38,
+    "total": 598,
+    "sec": 0.5
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2991,
+    "completion": 221,
+    "total": 3212,
+    "sec": 1.1,
+    "ref_chars": 2453
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "q": "上鎖掛牌的順序是什麼？",
+  "ctx": null,
+  "answer": "這個我手邊的資料沒有寫，要問你們廠的工安單位喔。",
+  "found": false,
+  "sources": [],
+  "pages_read": [
+   "知識卡/上鎖掛牌（LOTO）.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 395,
+    "completion": 20,
+    "total": 415,
+    "sec": 0.6
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 1021,
+    "completion": 58,
+    "total": 1079,
+    "sec": 0.7,
+    "ref_chars": 366
+   }
+  ]
+ },
+ {
+  "no": 6,
+  "q": "同事被蒸汽燙傷要怎麼處理？",
+  "ctx": null,
+  "answer": "先用流動冷水沖 15–30 分鐘降溫，然後在水中小心脫去沾到的衣物，泡在冷水裡，再蓋上乾淨布，最後送醫。這樣能快速降低組織溫度，減少燙傷深度，避免感染與後遺症。實際急救請參加合格的急救訓練。",
+  "found": true,
+  "sources": [
+   {
+    "title": "沖脫泡蓋送",
+    "path": "知識卡/沖脫泡蓋送.md",
+    "cite": "官方指引"
+   }
+  ],
+  "pages_read": [
+   "知識卡/沖脫泡蓋送.md",
+   "事件/人員受傷.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 529,
+    "completion": 25,
+    "total": 554,
+    "sec": 0.4
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2982,
+    "completion": 150,
+    "total": 3132,
+    "sec": 1.0,
+    "ref_chars": 2490
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "q": "承攬商又不是我們公司的人，我也要管嗎？",
+  "ctx": null,
+  "answer": "要管，因為承攬商在廠內作業，我方仍負安全管理責任。職業安全衛生法第26條規定交付前要做風險評估並告知危害，第27條則要求共同作業時設協議組織、巡視、指導教育訓練，這些都涵蓋承攬商的安全。",
+  "found": true,
+  "sources": [
+   {
+    "title": "承攬管理",
+    "path": "知識卡/承攬管理.md",
+    "cite": "職業安全衛生法 §26"
+   }
+  ],
+  "pages_read": [
+   "知識卡/承攬管理.md",
+   "事件/承攬商作業異常.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 409,
+    "completion": 28,
+    "total": 437,
+    "sec": 0.5
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2861,
+    "completion": 145,
+    "total": 3006,
+    "sec": 0.7,
+    "ref_chars": 2442
+   }
+  ]
+ },
+ {
+  "no": 8,
+  "q": "LEL 30% 是什麼意思？",
+  "ctx": null,
+  "answer": "LEL 30% 代表可燃氣體濃度已達到爆炸下限的 30%，此時必須立刻撤離人員、停止所有火源並加強通風。因為濃度超過此門檻，火花或熱源就可能引發爆炸。（職業安全衛生設施規則 §177）",
+  "found": true,
+  "sources": [
+   {
+    "title": "LEL 爆炸下限",
+    "path": "知識卡/LEL爆炸下限.md",
+    "cite": "職業安全衛生設施規則 §177"
+   }
+  ],
+  "pages_read": [
+   "知識卡/LEL爆炸下限.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 451,
+    "completion": 57,
+    "total": 508,
+    "sec": 0.6
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 1041,
+    "completion": 128,
+    "total": 1169,
+    "sec": 0.8,
+    "ref_chars": 415
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "q": "斷路器跳掉了可以再推上去嗎？",
+  "ctx": null,
+  "answer": "不能直接把斷路器推回去，跳脫表示有異常，必須先檢查原因並依規定上鎖掛牌，確認安全後才可復電。這樣才能避免小故障演變成火災。",
+  "found": true,
+  "sources": [
+   {
+    "title": "斷路器跳脫",
+    "path": "知識卡/斷路器跳脫.md",
+    "cite": "職業安全衛生設施規則 §276"
+   }
+  ],
+  "pages_read": [
+   "知識卡/斷路器跳脫.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 386,
+    "completion": 41,
+    "total": 427,
+    "sec": 0.7
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 956,
+    "completion": 112,
+    "total": 1068,
+    "sec": 0.7,
+    "ref_chars": 306
+   }
+  ]
+ },
+ {
+  "no": 10,
+  "q": "要怎麼樣才能拿到 S 評等？",
+  "ctx": null,
+  "answer": "要拿到 S 評等，必須安全值保持在 90 以上、所有事件都取得 3 星，且在巡檢時找出 PPE 違規。只要符合這三個條件，就會得到 S 評等。",
+  "found": true,
+  "sources": [
+   {
+    "title": "遊戲玩法與評分",
+    "path": "遊戲/遊戲玩法與評分.md",
+    "cite": ""
+   }
+  ],
+  "pages_read": [
+   "遊戲/遊戲玩法與評分.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 358,
+    "completion": 20,
+    "total": 378,
+    "sec": 0.6
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 1822,
+    "completion": 103,
+    "total": 1925,
+    "sec": 0.7,
+    "ref_chars": 1417
+   }
+  ]
+ },
+ {
+  "no": 11,
+  "q": "為什麼？",
+  "ctx": {
+   "event": "spill",
+   "event_title": "化學品洩漏",
+   "step": "用過的吸液棉怎麼處理",
+   "choice": "丟進一般垃圾桶"
+  },
+  "answer": "不能把用過的吸液棉丟進一般垃圾桶，因為沾了化學品的吸液棉屬於有害廢棄物，必須放入有標示的廢棄物桶以避免二次污染。這樣才能確保化學品不再擴散，也符合公司對廢棄物的分類要求。",
+  "found": true,
+  "sources": [
+   {
+    "title": "吸液棉與溢漏處理箱",
+    "path": "知識卡/吸液棉與溢漏處理箱.md",
+    "cite": "公司常見做法"
+   },
+   {
+    "title": "化學品洩漏",
+    "path": "事件/化學品洩漏.md",
+    "cite": "公司常見做法"
+   }
+  ],
+  "pages_read": [
+   "知識卡/吸液棉與溢漏處理箱.md",
+   "事件/化學品洩漏.md"
+  ],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 590,
+    "completion": 72,
+    "total": 662,
+    "sec": 0.6
+   },
+   {
+    "model": "openai/gpt-oss-120b",
+    "prompt": 2863,
+    "completion": 155,
+    "total": 3018,
+    "sec": 1.0,
+    "ref_chars": 2251
+   }
+  ]
+ },
+ {
+  "no": 12,
+  "q": "進入儲槽內部清洗要注意什麼？",
+  "ctx": null,
+  "answer": "這個我手邊的資料沒有寫，要問你們廠的工安單位喔。",
+  "found": false,
+  "sources": [],
+  "pages_read": [],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 401,
+    "completion": 30,
+    "total": 431,
+    "sec": 0.6
+   }
+  ]
+ },
+ {
+  "no": 13,
+  "q": "今天中午便當吃什麼？",
+  "ctx": null,
+  "answer": "這個我手邊的資料沒有寫，要問你們廠的工安單位喔。",
+  "found": false,
+  "sources": [],
+  "pages_read": [],
+  "usage": [
+   {
+    "model": "openai/gpt-oss-20b",
+    "prompt": 356,
+    "completion": 23,
+    "total": 379,
+    "sec": 0.6
+   }
+  ]
+ }
+]
